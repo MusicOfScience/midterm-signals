@@ -2,8 +2,8 @@
   "schema_version": "1.0.0",
   "model": "MIDTERM SIGNALS baseline-v1.0",
   "production_forecast": "published",
-  "generated_at": "2026-11-29T20:29:36.468991Z",
-  "data_refreshed_at": "2026-11-29T20:29:36.468991Z",
+  "generated_at": "2026-11-30T08:19:15.488933Z",
+  "data_refreshed_at": "2026-11-30T08:19:15.488933Z",
   "election_date": "2026-11-03",
   "days_to_election": 0,
   "summary": {
@@ -28062,16 +28062,16 @@
             "party": "R",
             "fec_candidate_id": "H0CA35146",
             "fec_name": "CARGILE, MIKE",
-            "receipts": 9799.0,
-            "disbursements": 9821.96,
-            "cash_on_hand": 447.81,
+            "receipts": 9999.0,
+            "disbursements": 9845.56,
+            "cash_on_hand": 624.21,
             "debts_owed_by": 5959.54,
-            "coverage_through": "2026-10-14",
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H0CA35146/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": false
+        "coverage_mismatch": true
       },
       "change": {
         "dem_probability": 0.0,
@@ -35030,10 +35030,10 @@
             "fec_candidate_id": "H6IA04217",
             "fec_name": "DAWSON, DAVE",
             "receipts": 277286.09,
-            "disbursements": 273272.77,
-            "cash_on_hand": 4013.32,
+            "disbursements": 277286.09,
+            "cash_on_hand": 0.0,
             "debts_owed_by": 0.0,
-            "coverage_through": "2026-11-23",
+            "coverage_through": "2026-12-03",
             "source": "https://www.fec.gov/data/candidate/H6IA04217/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           },
@@ -48773,16 +48773,16 @@
             "party": "R",
             "fec_candidate_id": "H2NY17162",
             "fec_name": "LAWLER, MICHAEL VINCENT",
-            "receipts": 10317627.15,
-            "disbursements": 8527471.61,
-            "cash_on_hand": 1959524.06,
+            "receipts": 11145981.43,
+            "disbursements": 10838114.11,
+            "cash_on_hand": 477235.84,
             "debts_owed_by": 0.0,
-            "coverage_through": "2026-10-14",
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H2NY17162/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": false
+        "coverage_mismatch": true
       },
       "change": {
         "dem_probability": 0.0,
@@ -54901,11 +54901,11 @@
             "party": "D",
             "fec_candidate_id": "H4TN04270",
             "fec_name": "BRODERICK, VICTORIA",
-            "receipts": 94216.96,
-            "disbursements": 90061.87,
-            "cash_on_hand": 11847.54,
+            "receipts": 128604.56,
+            "disbursements": 113721.18,
+            "cash_on_hand": 22575.83,
             "debts_owed_by": 0.0,
-            "coverage_through": "2026-10-14",
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H4TN04270/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           },
@@ -54924,7 +54924,7 @@
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": false
+        "coverage_mismatch": true
       },
       "change": {
         "dem_probability": 0.0,
@@ -55254,11 +55254,11 @@
             "party": "D",
             "fec_candidate_id": "H6TN08367",
             "fec_name": "KUHN, HEIDI",
-            "receipts": 112308.98,
-            "disbursements": 105720.36,
-            "cash_on_hand": 6588.62,
+            "receipts": 136602.05,
+            "disbursements": 135926.53,
+            "cash_on_hand": 675.52,
             "debts_owed_by": 0.0,
-            "coverage_through": "2026-10-14",
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H6TN08367/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           },
@@ -55277,7 +55277,7 @@
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": false
+        "coverage_mismatch": true
       },
       "change": {
         "dem_probability": 0.0,
@@ -62267,7 +62267,7 @@
       "kind": "public Git repository",
       "state": "current",
       "url": "https://github.com/ElectIndex/26_us_forecast_data",
-      "last_success": "2026-11-29T20:29:36.468991Z",
+      "last_success": "2026-11-30T08:19:15.488933Z",
       "note": "Pinned by commit before each model run."
     },
     {
@@ -62300,7 +62300,7 @@
       "kind": "third-party forecast",
       "state": "current",
       "url": "https://insideelections.com/ratings/house/",
-      "last_success": "2026-11-29T20:29:43.129695Z",
+      "last_success": "2026-11-30T08:19:24.838119Z",
       "last_observation": "2026-10-29",
       "note": "470 native race ratings via public API; no model effect."
     },
@@ -62334,7 +62334,7 @@
       "kind": "campaign finance",
       "state": "current",
       "url": "https://www.fec.gov/data/",
-      "last_success": "2026-11-29T20:29:45.508666Z",
+      "last_success": "2026-11-30T08:19:27.624625Z",
       "last_observation": "2026-12-31",
       "note": "Official bulk adapter; 860 candidate summaries matched to production candidates."
     },
@@ -62343,7 +62343,7 @@
       "label": "Campaign signals",
       "kind": "structured election intelligence",
       "state": "current",
-      "last_success": "2026-11-29T20:29:43.129695Z",
+      "last_success": "2026-11-30T08:19:24.838119Z",
       "last_observation": "2026-11-20",
       "note": "120 structured records. Poll inputs are labelled; qualitative/external/FEC context defaults to model effect NONE."
     },
@@ -77735,7 +77735,7 @@
       "gcb_polls.csv",
       "race_polls.csv"
     ],
-    "retrieved_at": "2026-11-29T20:29:36.468991Z",
+    "retrieved_at": "2026-11-30T08:19:15.488933Z",
     "note": "MIDTERM SIGNALS consumes factual/curated election inputs from the upstream repository, not its forecast probabilities. Numerical transformations and simulations are performed here."
   },
   "limitations": [
@@ -77754,12 +77754,25 @@
     "senate_expected_dem_seats": 0.0,
     "generic_ballot_d_minus_r": 0.0,
     "changed_inputs": [],
-    "previous_generated_at": "2026-11-29T07:25:05.400457Z"
+    "previous_generated_at": "2026-11-29T20:29:36.468991Z"
   },
   "briefing": {
     "thirty_second_read": "MIDTERM SIGNALS gives Democrats a 96% probability of House control and a 82% probability of Senate control. The current weighted generic congressional ballot is D+8.4. The House 80% Democratic-seat interval is 222–257; the Senate interval is 50–55."
   },
   "history_summaries": [
+    {
+      "file": "2026-11-30T081915Z.json",
+      "generated_at": "2026-11-30T08:19:15.488933Z",
+      "house": 0.9568,
+      "senate": 0.815,
+      "house_seats": 239.2,
+      "senate_seats": 52.3,
+      "generic_ballot_d_minus_r": 8.4,
+      "model": "MIDTERM SIGNALS baseline-v1.0",
+      "upstream_commit": "24db84ab8ef5dcf68f3e3994a29ded9dccc7840c",
+      "input_sha256": "b696421b6525cb2d13b88842f8b00b5b06787baa9d53bf42e85ea59f8cd34420",
+      "changed_inputs": []
+    },
     {
       "file": "2026-11-29T202936Z.json",
       "generated_at": "2026-11-29T20:29:36.468991Z",
