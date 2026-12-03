@@ -2,8 +2,8 @@
   "schema_version": "1.0.0",
   "model": "MIDTERM SIGNALS baseline-v1.0",
   "production_forecast": "published",
-  "generated_at": "2026-12-02T10:50:40.452269Z",
-  "data_refreshed_at": "2026-12-02T10:50:40.452269Z",
+  "generated_at": "2026-12-03T15:02:51.372566Z",
+  "data_refreshed_at": "2026-12-03T15:02:51.372566Z",
   "election_date": "2026-11-03",
   "days_to_election": 0,
   "summary": {
@@ -13205,11 +13205,11 @@
             "party": "D",
             "fec_candidate_id": "S6AL00518",
             "fec_name": "WESS, EVERETT W",
-            "receipts": 128570.16,
-            "disbursements": 118027.37,
-            "cash_on_hand": 10542.79,
-            "debts_owed_by": 70643.23,
-            "coverage_through": "2026-10-14",
+            "receipts": 134892.59,
+            "disbursements": 134892.59,
+            "cash_on_hand": 0.0,
+            "debts_owed_by": 0.0,
+            "coverage_through": "2026-12-01",
             "source": "https://www.fec.gov/data/candidate/S6AL00518/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           },
@@ -13219,16 +13219,16 @@
             "party": "R",
             "fec_candidate_id": "S6AL00476",
             "fec_name": "MOORE, FELIX BARRY",
-            "receipts": 4635925.74,
-            "disbursements": 4293858.11,
-            "cash_on_hand": 467199.29,
+            "receipts": 5090301.51,
+            "disbursements": 4544373.42,
+            "cash_on_hand": 671059.75,
             "debts_owed_by": 534459.39,
-            "coverage_through": "2026-10-14",
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/S6AL00476/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": false
+        "coverage_mismatch": true
       },
       "change": {
         "dem_probability": 0.0,
@@ -13507,16 +13507,16 @@
             "party": "R",
             "fec_candidate_id": "S6CO00507",
             "fec_name": "BAISLEY, MARK",
-            "receipts": 138210.47,
-            "disbursements": 110837.45,
-            "cash_on_hand": 27709.93,
+            "receipts": 138190.47,
+            "disbursements": 112247.45,
+            "cash_on_hand": 26279.93,
             "debts_owed_by": 0.0,
-            "coverage_through": "2026-10-14",
+            "coverage_through": "2026-12-02",
             "source": "https://www.fec.gov/data/candidate/S6CO00507/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": false
+        "coverage_mismatch": true
       },
       "change": {
         "dem_probability": 0.0,
@@ -18660,20 +18660,6 @@
             "debts_owed_by": 0.0,
             "coverage_through": "2026-10-14",
             "source": "https://www.fec.gov/data/candidate/S6MN00440/?cycle=2026&election_full=true",
-            "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
-          },
-          {
-            "race_code": "MN-SEN",
-            "candidate": "Michele Tafoya",
-            "party": "R",
-            "fec_candidate_id": "S6MN00556",
-            "fec_name": "TAFOYA, MICHELE",
-            "receipts": 46625.58,
-            "disbursements": 44745.68,
-            "cash_on_hand": 2211.0,
-            "debts_owed_by": 0.0,
-            "coverage_through": "2026-10-14",
-            "source": "https://www.fec.gov/data/candidate/S6MN00556/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
@@ -24405,16 +24391,16 @@
             "party": "R",
             "fec_candidate_id": "H0AR03055",
             "fec_name": "WOMACK, STEPHEN A THE HON",
-            "receipts": 2363074.02,
-            "disbursements": 1668235.49,
-            "cash_on_hand": 2410732.19,
+            "receipts": 2518190.01,
+            "disbursements": 2100651.19,
+            "cash_on_hand": 2133432.48,
             "debts_owed_by": 0.0,
-            "coverage_through": "2026-10-14",
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H0AR03055/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": false
+        "coverage_mismatch": true
       },
       "change": {
         "dem_probability": 0.0,
@@ -24598,7 +24584,7 @@
             "party": "D",
             "fec_candidate_id": "H4AZ01194",
             "fec_name": "SHAH, AMISH DR.",
-            "receipts": 5654453.93,
+            "receipts": 5636950.58,
             "disbursements": 5540210.49,
             "cash_on_hand": 206045.34,
             "debts_owed_by": 36998.11,
@@ -25117,16 +25103,16 @@
             "party": "R",
             "fec_candidate_id": "H4AZ07134",
             "fec_name": "BUTIEREZ, DANIEL",
-            "receipts": 233882.4,
-            "disbursements": 223187.87,
-            "cash_on_hand": 11286.67,
-            "debts_owed_by": 144120.0,
-            "coverage_through": "2026-10-14",
+            "receipts": 235103.4,
+            "disbursements": 235695.54,
+            "cash_on_hand": 0.0,
+            "debts_owed_by": 0.0,
+            "coverage_through": "2026-12-02",
             "source": "https://www.fec.gov/data/candidate/H4AZ07134/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": false
+        "coverage_mismatch": true
       },
       "change": {
         "dem_probability": 0.0,
@@ -26575,16 +26561,16 @@
             "party": "R",
             "fec_candidate_id": "H0CA17193",
             "fec_name": "TANDON, RITESH",
-            "receipts": 57011.48,
-            "disbursements": 51784.26,
-            "cash_on_hand": 5227.22,
-            "debts_owed_by": 0.0,
-            "coverage_through": "2026-10-14",
+            "receipts": 59131.48,
+            "disbursements": 58970.11,
+            "cash_on_hand": 161.37,
+            "debts_owed_by": 22122.0,
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H0CA17193/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": false
+        "coverage_mismatch": true
       },
       "change": {
         "dem_probability": 0.0,
@@ -26644,11 +26630,11 @@
             "party": "D",
             "fec_candidate_id": "H4CA16049",
             "fec_name": "LOFGREN, ZOE",
-            "receipts": 1983394.32,
-            "disbursements": 1620786.13,
-            "cash_on_hand": 602360.54,
+            "receipts": 2109695.12,
+            "disbursements": 1788446.29,
+            "cash_on_hand": 561001.18,
             "debts_owed_by": 0.0,
-            "coverage_through": "2026-10-14",
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H4CA16049/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           },
@@ -26667,7 +26653,7 @@
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": true
+        "coverage_mismatch": false
       },
       "change": {
         "dem_probability": 0.0,
@@ -27080,11 +27066,11 @@
             "party": "D",
             "fec_candidate_id": "H6CA23230",
             "fec_name": "HODGE, TESSA LYNN",
-            "receipts": 126771.66,
-            "disbursements": 114337.33,
+            "receipts": 233798.0,
+            "disbursements": 221363.67,
             "cash_on_hand": 12434.33,
             "debts_owed_by": 3770.4,
-            "coverage_through": "2026-10-14",
+            "coverage_through": "2026-12-01",
             "source": "https://www.fec.gov/data/candidate/H6CA23230/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           },
@@ -27103,7 +27089,7 @@
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": false
+        "coverage_mismatch": true
       },
       "change": {
         "dem_probability": 0.0,
@@ -27329,8 +27315,8 @@
             "party": "D",
             "fec_candidate_id": "H6CA26266",
             "fec_name": "IRWIN, JACQUI V",
-            "receipts": 1170990.11,
-            "disbursements": 713178.78,
+            "receipts": 1172190.11,
+            "disbursements": 714378.78,
             "cash_on_hand": 457811.33,
             "debts_owed_by": 8000.0,
             "coverage_through": "2026-10-14",
@@ -27661,16 +27647,16 @@
             "party": "R",
             "fec_candidate_id": "H6CA30250",
             "fec_name": "MEYERS, SCOTT ALAN",
-            "receipts": 122819.35,
-            "disbursements": 117577.75,
-            "cash_on_hand": 5241.6,
-            "debts_owed_by": 98500.0,
-            "coverage_through": "2026-10-14",
+            "receipts": 129981.8,
+            "disbursements": 127145.55,
+            "cash_on_hand": 2836.25,
+            "debts_owed_by": 104500.0,
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H6CA30250/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": false
+        "coverage_mismatch": true
       },
       "change": {
         "dem_probability": 0.0,
@@ -28670,16 +28656,16 @@
             "party": "R",
             "fec_candidate_id": "H6CA43188",
             "fec_name": "MORALES, CRISTIAN",
-            "receipts": 14995.0,
-            "disbursements": 14456.26,
-            "cash_on_hand": 538.74,
-            "debts_owed_by": 12745.0,
-            "coverage_through": "2026-10-14",
+            "receipts": 18960.0,
+            "disbursements": 18948.0,
+            "cash_on_hand": 12.0,
+            "debts_owed_by": 16505.0,
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H6CA43188/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": false
+        "coverage_mismatch": true
       },
       "change": {
         "dem_probability": 0.0,
@@ -30154,16 +30140,16 @@
             "party": "R",
             "fec_candidate_id": "H6CO07122",
             "fec_name": "BENNETT, TIMOTHY",
-            "receipts": 109339.34,
-            "disbursements": 104724.18,
-            "cash_on_hand": 4615.16,
+            "receipts": 112735.39,
+            "disbursements": 112674.72,
+            "cash_on_hand": 60.67,
             "debts_owed_by": 13750.0,
-            "coverage_through": "2026-10-14",
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H6CO07122/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": false
+        "coverage_mismatch": true
       },
       "change": {
         "dem_probability": 0.0,
@@ -30445,10 +30431,10 @@
             "fec_candidate_id": "H6CT02196",
             "fec_name": "AUSTIN, GEORGE PATRICK",
             "receipts": 318572.98,
-            "disbursements": 258826.47,
-            "cash_on_hand": 59746.51,
-            "debts_owed_by": 240000.0,
-            "coverage_through": "2026-11-23",
+            "disbursements": 318572.98,
+            "cash_on_hand": 0.0,
+            "debts_owed_by": 0.0,
+            "coverage_through": "2026-11-30",
             "source": "https://www.fec.gov/data/candidate/H6CT02196/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
@@ -30513,11 +30499,11 @@
             "party": "D",
             "fec_candidate_id": "H0CT03072",
             "fec_name": "DELAURO, ROSA L",
-            "receipts": 1622998.67,
-            "disbursements": 1765031.64,
-            "cash_on_hand": 83415.12,
+            "receipts": 1749313.85,
+            "disbursements": 1895393.34,
+            "cash_on_hand": 79368.6,
             "debts_owed_by": 0.0,
-            "coverage_through": "2026-10-14",
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H0CT03072/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           },
@@ -30536,7 +30522,7 @@
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": false
+        "coverage_mismatch": true
       },
       "change": {
         "dem_probability": 0.0,
@@ -30714,16 +30700,16 @@
             "party": "R",
             "fec_candidate_id": "H6CT05231",
             "fec_name": "SHEA, CHRIS",
-            "receipts": 465963.04,
-            "disbursements": 412194.61,
-            "cash_on_hand": 53768.43,
+            "receipts": 511953.71,
+            "disbursements": 509230.08,
+            "cash_on_hand": 2723.63,
             "debts_owed_by": 0.0,
-            "coverage_through": "2026-10-14",
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H6CT05231/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": false
+        "coverage_mismatch": true
       },
       "change": {
         "dem_probability": 0.0,
@@ -30949,11 +30935,11 @@
             "party": "D",
             "fec_candidate_id": "H6FL02299",
             "fec_name": "GREEN, AMANDA MARIE",
-            "receipts": 658316.41,
-            "disbursements": 630177.85,
-            "cash_on_hand": 28138.56,
+            "receipts": 762681.04,
+            "disbursements": 762681.04,
+            "cash_on_hand": 0.0,
             "debts_owed_by": 0.0,
-            "coverage_through": "2026-10-14",
+            "coverage_through": "2026-12-02",
             "source": "https://www.fec.gov/data/candidate/H6FL02299/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           },
@@ -30972,7 +30958,7 @@
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": false
+        "coverage_mismatch": true
       },
       "change": {
         "dem_probability": 0.0,
@@ -31115,11 +31101,11 @@
             "party": "D",
             "fec_candidate_id": "H6FL05193",
             "fec_name": "HOLLOWAY, LASHONDA J",
-            "receipts": 58546.29,
+            "receipts": 71604.69,
             "disbursements": 24880.85,
-            "cash_on_hand": 44105.44,
+            "cash_on_hand": 57163.84,
             "debts_owed_by": 10440.0,
-            "coverage_through": "2026-10-14",
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H6FL05193/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           },
@@ -31138,7 +31124,7 @@
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": false
+        "coverage_mismatch": true
       },
       "change": {
         "dem_probability": 0.0,
@@ -31212,16 +31198,16 @@
             "party": "R",
             "fec_candidate_id": "H6FL04105",
             "fec_name": "RUTHERFORD, JOHN",
-            "receipts": 913650.12,
-            "disbursements": 851256.31,
-            "cash_on_hand": 240063.46,
+            "receipts": 962424.06,
+            "disbursements": 1021132.06,
+            "cash_on_hand": 118961.65,
             "debts_owed_by": 0.0,
-            "coverage_through": "2026-10-14",
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H6FL04105/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": false
+        "coverage_mismatch": true
       },
       "change": {
         "dem_probability": 0.0,
@@ -32824,11 +32810,11 @@
             "party": "D",
             "fec_candidate_id": "H2FL14053",
             "fec_name": "FRANKEL, LOIS J.",
-            "receipts": 2631967.91,
-            "disbursements": 2355305.54,
-            "cash_on_hand": 564089.62,
+            "receipts": 2730404.8,
+            "disbursements": 2512651.3,
+            "cash_on_hand": 505180.75,
             "debts_owed_by": 0.0,
-            "coverage_through": "2026-10-14",
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H2FL14053/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           },
@@ -32847,7 +32833,7 @@
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": false
+        "coverage_mismatch": true
       },
       "change": {
         "dem_probability": 0.0,
@@ -33252,16 +33238,16 @@
             "party": "R",
             "fec_candidate_id": "H8FL27185",
             "fec_name": "SALAZAR, MARIA ELVIRA",
-            "receipts": 2519401.34,
-            "disbursements": 2249750.07,
-            "cash_on_hand": 1680478.41,
+            "receipts": 2775300.0,
+            "disbursements": 3882399.11,
+            "cash_on_hand": 303728.03,
             "debts_owed_by": 14300.0,
-            "coverage_through": "2026-10-14",
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H8FL27185/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": false
+        "coverage_mismatch": true
       },
       "change": {
         "dem_probability": 0.0,
@@ -33916,11 +33902,11 @@
             "party": "D",
             "fec_candidate_id": "H6GA07221",
             "fec_name": "KOZYCKI, ANTHONY LAWRENCE",
-            "receipts": 922117.45,
-            "disbursements": 431822.9,
-            "cash_on_hand": 490294.55,
+            "receipts": 964642.35,
+            "disbursements": 461826.54,
+            "cash_on_hand": 502815.81,
             "debts_owed_by": 716702.32,
-            "coverage_through": "2026-10-14",
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H6GA07221/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           },
@@ -33939,7 +33925,7 @@
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": false
+        "coverage_mismatch": true
       },
       "change": {
         "dem_probability": 0.0,
@@ -34386,16 +34372,16 @@
             "party": "R",
             "fec_candidate_id": "H2GA12121",
             "fec_name": "ALLEN, RICHARD W",
-            "receipts": 1265488.08,
-            "disbursements": 975580.08,
-            "cash_on_hand": 1464864.66,
+            "receipts": 1365356.23,
+            "disbursements": 1125681.71,
+            "cash_on_hand": 1414631.18,
             "debts_owed_by": 1639945.28,
-            "coverage_through": "2026-10-14",
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H2GA12121/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": false
+        "coverage_mismatch": true
       },
       "change": {
         "dem_probability": 0.0,
@@ -35133,11 +35119,11 @@
             "party": "D",
             "fec_candidate_id": "H2ID01192",
             "fec_name": "PETERSON, KAYLEE JADE",
-            "receipts": 279403.54,
-            "disbursements": 260450.18,
-            "cash_on_hand": 24344.68,
+            "receipts": 297294.01,
+            "disbursements": 294340.19,
+            "cash_on_hand": 8345.14,
             "debts_owed_by": 0.0,
-            "coverage_through": "2026-10-14",
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H2ID01192/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           },
@@ -35156,7 +35142,7 @@
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": false
+        "coverage_mismatch": true
       },
       "change": {
         "dem_probability": 0.0,
@@ -36083,7 +36069,7 @@
             "receipts": 2588027.45,
             "disbursements": 1508902.74,
             "cash_on_hand": 2629689.37,
-            "debts_owed_by": 1017994.89,
+            "debts_owed_by": 1031494.89,
             "coverage_through": "2026-10-14",
             "source": "https://www.fec.gov/data/candidate/H8IL14067/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
@@ -37871,11 +37857,11 @@
             "party": "D",
             "fec_candidate_id": "H6KY02068",
             "fec_name": "WINGFIELD, MEGAN",
-            "receipts": 18055.19,
-            "disbursements": 16284.34,
-            "cash_on_hand": 1270.59,
+            "receipts": 20233.26,
+            "disbursements": 18227.85,
+            "cash_on_hand": 1505.15,
             "debts_owed_by": 0.0,
-            "coverage_through": "2026-10-14",
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H6KY02068/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           },
@@ -37894,7 +37880,7 @@
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": false
+        "coverage_mismatch": true
       },
       "change": {
         "dem_probability": 0.0,
@@ -38120,11 +38106,11 @@
             "party": "D",
             "fec_candidate_id": "H6KY05152",
             "fec_name": "PILLERSDORF, NED",
-            "receipts": 377088.72,
-            "disbursements": 270619.74,
-            "cash_on_hand": 106493.98,
+            "receipts": 407196.72,
+            "disbursements": 413371.18,
+            "cash_on_hand": -6149.46,
             "debts_owed_by": 0.0,
-            "coverage_through": "2026-10-14",
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H6KY05152/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           },
@@ -38143,7 +38129,7 @@
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": false
+        "coverage_mismatch": true
       },
       "change": {
         "dem_probability": 0.0,
@@ -38960,11 +38946,11 @@
             "party": "D",
             "fec_candidate_id": "H4MA03022",
             "fec_name": "MCGOVERN, JAMES P",
-            "receipts": 1013810.25,
-            "disbursements": 1038517.97,
-            "cash_on_hand": 369456.63,
+            "receipts": 1107274.39,
+            "disbursements": 1086109.87,
+            "cash_on_hand": 415328.87,
             "debts_owed_by": 0.0,
-            "coverage_through": "2026-10-14",
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H4MA03022/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
@@ -39416,11 +39402,11 @@
             "party": "D",
             "fec_candidate_id": "H2MA09072",
             "fec_name": "LYNCH, STEPHEN",
-            "receipts": 1060202.73,
-            "disbursements": 1647754.55,
-            "cash_on_hand": 501172.04,
+            "receipts": 1166151.16,
+            "disbursements": 1665892.34,
+            "cash_on_hand": 588982.68,
             "debts_owed_by": 0.0,
-            "coverage_through": "2026-10-14",
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H2MA09072/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
@@ -40954,11 +40940,11 @@
             "party": "D",
             "fec_candidate_id": "H4MI12079",
             "fec_name": "DINGELL, DEBBIE",
-            "receipts": 1525722.57,
-            "disbursements": 1413283.28,
-            "cash_on_hand": 455811.49,
+            "receipts": 1645962.07,
+            "disbursements": 1610105.38,
+            "cash_on_hand": 379228.89,
             "debts_owed_by": 0.0,
-            "coverage_through": "2026-10-14",
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H4MI12079/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
@@ -41473,16 +41459,16 @@
             "party": "R",
             "fec_candidate_id": "H2MI12198",
             "fec_name": "HOOPER, JAMES D",
-            "receipts": 2002.05,
+            "receipts": 2170.15,
             "disbursements": 3249.83,
-            "cash_on_hand": 7769.12,
+            "cash_on_hand": 7937.22,
             "debts_owed_by": 532.86,
-            "coverage_through": "2026-10-14",
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H2MI12198/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": false
+        "coverage_mismatch": true
       },
       "change": {
         "dem_probability": 0.0,
@@ -43225,11 +43211,11 @@
             "party": "D",
             "fec_candidate_id": "H4MS02068",
             "fec_name": "THOMPSON, BENNIE G.",
-            "receipts": 928245.03,
-            "disbursements": 1272252.92,
-            "cash_on_hand": 1282156.34,
+            "receipts": 1141360.15,
+            "disbursements": 1528205.94,
+            "cash_on_hand": 1239318.44,
             "debts_owed_by": 0.0,
-            "coverage_through": "2026-10-14",
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H4MS02068/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           },
@@ -43248,7 +43234,7 @@
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": false
+        "coverage_mismatch": true
       },
       "change": {
         "dem_probability": 0.0,
@@ -43309,9 +43295,9 @@
             "fec_candidate_id": "H6MS03228",
             "fec_name": "CHIARADIO, MICHAEL ALEXIS",
             "receipts": 224381.1,
-            "disbursements": 185042.01,
-            "cash_on_hand": 39338.89,
-            "debts_owed_by": 14149.09,
+            "disbursements": 186542.01,
+            "cash_on_hand": 37838.89,
+            "debts_owed_by": 12649.09,
             "coverage_through": "2026-10-14",
             "source": "https://www.fec.gov/data/candidate/H6MS03228/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
@@ -43759,11 +43745,11 @@
             "party": "D",
             "fec_candidate_id": "H6MT02150",
             "fec_name": "MILLER, BRIAN JAMES",
-            "receipts": 30958.49,
-            "disbursements": 28854.45,
-            "cash_on_hand": 668.84,
+            "receipts": 32122.82,
+            "disbursements": 30687.62,
+            "cash_on_hand": 0.0,
             "debts_owed_by": 0.0,
-            "coverage_through": "2026-10-14",
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H6MT02150/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           },
@@ -43782,7 +43768,7 @@
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": false
+        "coverage_mismatch": true
       },
       "change": {
         "dem_probability": 0.0,
@@ -45490,16 +45476,16 @@
             "party": "R",
             "fec_candidate_id": "H6NE03115",
             "fec_name": "SMITH, ADRIAN",
-            "receipts": 2246593.11,
-            "disbursements": 2073259.02,
-            "cash_on_hand": 1101567.09,
+            "receipts": 2369484.75,
+            "disbursements": 2243335.82,
+            "cash_on_hand": 1054381.93,
             "debts_owed_by": 0.0,
-            "coverage_through": "2026-10-14",
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H6NE03115/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": false
+        "coverage_mismatch": true
       },
       "change": {
         "dem_probability": 0.0,
@@ -45861,16 +45847,16 @@
             "party": "R",
             "fec_candidate_id": "H2NJ01187",
             "fec_name": "GALDO, DAMON",
-            "receipts": 16219.73,
-            "disbursements": 15516.24,
-            "cash_on_hand": 772.28,
-            "debts_owed_by": 100.0,
-            "coverage_through": "2026-10-14",
+            "receipts": 22387.24,
+            "disbursements": 22456.03,
+            "cash_on_hand": 0.0,
+            "debts_owed_by": 0.0,
+            "coverage_through": "2026-12-03",
             "source": "https://www.fec.gov/data/candidate/H2NJ01187/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": false
+        "coverage_mismatch": true
       },
       "change": {
         "dem_probability": 0.0,
@@ -48759,9 +48745,9 @@
             "party": "D",
             "fec_candidate_id": "H6NY17171",
             "fec_name": "CONLEY, CAIT",
-            "receipts": 10706692.07,
-            "disbursements": 9758152.57,
-            "cash_on_hand": 948539.5,
+            "receipts": 10714115.27,
+            "disbursements": 9758512.7,
+            "cash_on_hand": 955602.57,
             "debts_owed_by": 0.0,
             "coverage_through": "2026-10-14",
             "source": "https://www.fec.gov/data/candidate/H6NY17171/?cycle=2026&election_full=true",
@@ -49049,11 +49035,11 @@
             "party": "D",
             "fec_candidate_id": "H8NY21203",
             "fec_name": "TONKO, PAUL DAVID",
-            "receipts": 1247202.32,
-            "disbursements": 1355968.23,
-            "cash_on_hand": 490736.0,
+            "receipts": 1326190.65,
+            "disbursements": 1420730.64,
+            "cash_on_hand": 504961.92,
             "debts_owed_by": 0.0,
-            "coverage_through": "2026-10-14",
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H8NY21203/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           },
@@ -51285,11 +51271,11 @@
             "party": "D",
             "fec_candidate_id": "H6OK03272",
             "fec_name": "BYRD, SUZANNE",
-            "receipts": 18188.03,
-            "disbursements": 8679.86,
-            "cash_on_hand": 9508.17,
+            "receipts": 18720.03,
+            "disbursements": 18720.03,
+            "cash_on_hand": 0.0,
             "debts_owed_by": 0.0,
-            "coverage_through": "2026-10-14",
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H6OK03272/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           },
@@ -51308,7 +51294,7 @@
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": false
+        "coverage_mismatch": true
       },
       "change": {
         "dem_probability": 0.0,
@@ -54313,11 +54299,11 @@
             "party": "D",
             "fec_candidate_id": "H6SC05228",
             "fec_name": "DITTMER, MALLORY",
-            "receipts": 226553.04,
-            "disbursements": 146988.87,
-            "cash_on_hand": 79564.17,
+            "receipts": 232195.18,
+            "disbursements": 221269.29,
+            "cash_on_hand": 10925.89,
             "debts_owed_by": 0.0,
-            "coverage_through": "2026-10-14",
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H6SC05228/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           },
@@ -54336,7 +54322,7 @@
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": false
+        "coverage_mismatch": true
       },
       "change": {
         "dem_probability": 0.0,
@@ -54901,9 +54887,9 @@
             "party": "D",
             "fec_candidate_id": "H4TN04270",
             "fec_name": "BRODERICK, VICTORIA",
-            "receipts": 128604.56,
-            "disbursements": 113721.18,
-            "cash_on_hand": 22575.83,
+            "receipts": 128639.56,
+            "disbursements": 113408.97,
+            "cash_on_hand": 22923.04,
             "debts_owed_by": 0.0,
             "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H4TN04270/?cycle=2026&election_full=true",
@@ -55171,11 +55157,11 @@
             "party": "D",
             "fec_candidate_id": "H6TN07286",
             "fec_name": "COPELAND, DARDEN HUNTER",
-            "receipts": 1260502.49,
-            "disbursements": 1186816.61,
-            "cash_on_hand": 73685.88,
+            "receipts": 1439255.33,
+            "disbursements": 1411976.69,
+            "cash_on_hand": 27278.64,
             "debts_owed_by": 165000.0,
-            "coverage_through": "2026-10-14",
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H6TN07286/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           },
@@ -55185,11 +55171,11 @@
             "party": "R",
             "fec_candidate_id": "H6TN07161",
             "fec_name": "VAN EPPS, MATTHEW ROBERT",
-            "receipts": 2646914.76,
-            "disbursements": 2288459.51,
-            "cash_on_hand": 358455.25,
+            "receipts": 2725834.8,
+            "disbursements": 2625605.15,
+            "cash_on_hand": 100229.65,
             "debts_owed_by": 45000.0,
-            "coverage_through": "2026-10-14",
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H6TN07161/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
@@ -56602,16 +56588,16 @@
             "party": "R",
             "fec_candidate_id": "H2TX14149",
             "fec_name": "WEBER, RANDY",
-            "receipts": 1132031.98,
-            "disbursements": 823759.17,
-            "cash_on_hand": 928845.02,
+            "receipts": 1227539.34,
+            "disbursements": 934188.79,
+            "cash_on_hand": 913922.76,
             "debts_owed_by": 0.0,
-            "coverage_through": "2026-10-14",
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H2TX14149/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": false
+        "coverage_mismatch": true
       },
       "change": {
         "dem_probability": 0.0,
@@ -57299,11 +57285,11 @@
             "party": "D",
             "fec_candidate_id": "H4TX22197",
             "fec_name": "GREENE-SCOTT, MARQUETTE",
-            "receipts": 68294.77,
-            "disbursements": 65867.9,
-            "cash_on_hand": 2630.47,
-            "debts_owed_by": 1907.44,
-            "coverage_through": "2026-10-14",
+            "receipts": 72684.46,
+            "disbursements": 71856.53,
+            "cash_on_hand": 1148.32,
+            "debts_owed_by": 2000.0,
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H4TX22197/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           },
@@ -57322,7 +57308,7 @@
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": false
+        "coverage_mismatch": true
       },
       "change": {
         "dem_probability": 0.0,
@@ -57922,11 +57908,11 @@
             "party": "D",
             "fec_candidate_id": "H8TX29052",
             "fec_name": "GARCIA, SYLVIA R",
-            "receipts": 1201321.76,
-            "disbursements": 1337311.57,
-            "cash_on_hand": 235764.0,
+            "receipts": 1238384.37,
+            "disbursements": 1415168.23,
+            "cash_on_hand": 194969.95,
             "debts_owed_by": 0.0,
-            "coverage_through": "2026-10-14",
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H8TX29052/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           },
@@ -57945,7 +57931,7 @@
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": true
+        "coverage_mismatch": false
       },
       "change": {
         "dem_probability": 0.0,
@@ -58585,11 +58571,11 @@
             "party": "R",
             "fec_candidate_id": "H6TX02079",
             "fec_name": "BABIN, BRIAN",
-            "receipts": 1201013.89,
-            "disbursements": 918916.66,
-            "cash_on_hand": 928299.88,
+            "receipts": 1327463.62,
+            "disbursements": 960514.77,
+            "cash_on_hand": 1013151.5,
             "debts_owed_by": 0.0,
-            "coverage_through": "2026-10-14",
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H6TX02079/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
@@ -60061,16 +60047,16 @@
             "party": "R",
             "fec_candidate_id": "H6VA08252",
             "fec_name": "SABIO, TONY",
-            "receipts": 44255.68,
-            "disbursements": 37625.89,
-            "cash_on_hand": 6204.79,
+            "receipts": 47216.61,
+            "disbursements": 44594.46,
+            "cash_on_hand": 2197.15,
             "debts_owed_by": 0.0,
-            "coverage_through": "2026-10-14",
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H6VA08252/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": false
+        "coverage_mismatch": true
       },
       "change": {
         "dem_probability": 0.0,
@@ -60227,16 +60213,16 @@
             "party": "R",
             "fec_candidate_id": "H2VA10273",
             "fec_name": "BECKWITH, DAVID",
-            "receipts": 256489.11,
-            "disbursements": 232678.0,
-            "cash_on_hand": 31847.36,
+            "receipts": 301055.4,
+            "disbursements": 307861.42,
+            "cash_on_hand": 1230.23,
             "debts_owed_by": 80000.0,
-            "coverage_through": "2026-10-14",
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H2VA10273/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": false
+        "coverage_mismatch": true
       },
       "change": {
         "dem_probability": 0.0,
@@ -60523,16 +60509,16 @@
             "party": "R",
             "fec_candidate_id": "H4WA01282",
             "fec_name": "SILVA, MARY",
-            "receipts": 8478.7,
-            "disbursements": 7435.97,
-            "cash_on_hand": 1298.86,
+            "receipts": 9430.43,
+            "disbursements": 8343.45,
+            "cash_on_hand": 1343.11,
             "debts_owed_by": 0.0,
-            "coverage_through": "2026-10-14",
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H4WA01282/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": false
+        "coverage_mismatch": true
       },
       "change": {
         "dem_probability": 0.0,
@@ -61048,11 +61034,11 @@
             "party": "D",
             "fec_candidate_id": "H6WA07458",
             "fec_name": "JAYAPAL, PRAMILA",
-            "receipts": 2920966.88,
-            "disbursements": 3180450.73,
-            "cash_on_hand": 1753240.92,
+            "receipts": 3084392.82,
+            "disbursements": 3393754.53,
+            "cash_on_hand": 1703363.06,
             "debts_owed_by": 0.0,
-            "coverage_through": "2026-10-14",
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H6WA07458/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           },
@@ -61071,7 +61057,7 @@
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": false
+        "coverage_mismatch": true
       },
       "change": {
         "dem_probability": 0.0,
@@ -61814,11 +61800,11 @@
             "party": "D",
             "fec_candidate_id": "H6WI06191",
             "fec_name": "SMITH, BRADLEY",
-            "receipts": 322260.9,
-            "disbursements": 230957.63,
-            "cash_on_hand": 91303.27,
+            "receipts": 347169.12,
+            "disbursements": 296556.02,
+            "cash_on_hand": 50613.1,
             "debts_owed_by": 0.0,
-            "coverage_through": "2026-10-14",
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H6WI06191/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           },
@@ -61837,7 +61823,7 @@
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": false
+        "coverage_mismatch": true
       },
       "change": {
         "dem_probability": 0.0,
@@ -62267,7 +62253,7 @@
       "kind": "public Git repository",
       "state": "current",
       "url": "https://github.com/ElectIndex/26_us_forecast_data",
-      "last_success": "2026-12-02T10:50:40.452269Z",
+      "last_success": "2026-12-03T15:02:51.372566Z",
       "note": "Pinned by commit before each model run."
     },
     {
@@ -62300,7 +62286,7 @@
       "kind": "third-party forecast",
       "state": "current",
       "url": "https://insideelections.com/ratings/house/",
-      "last_success": "2026-12-02T10:50:50.568106Z",
+      "last_success": "2026-12-03T15:03:01.627713Z",
       "last_observation": "2026-10-29",
       "note": "470 native race ratings via public API; no model effect."
     },
@@ -62334,17 +62320,17 @@
       "kind": "campaign finance",
       "state": "current",
       "url": "https://www.fec.gov/data/",
-      "last_success": "2026-12-02T10:50:53.046912Z",
+      "last_success": "2026-12-03T15:03:07.094623Z",
       "last_observation": "2026-12-31",
-      "note": "Official bulk adapter; 860 candidate summaries matched to production candidates."
+      "note": "Official bulk adapter; 859 candidate summaries matched to production candidates."
     },
     {
       "id": "campaign_signals",
       "label": "Campaign signals",
       "kind": "structured election intelligence",
       "state": "current",
-      "last_success": "2026-12-02T10:50:50.568106Z",
-      "last_observation": "2026-11-23",
+      "last_success": "2026-12-03T15:03:01.627713Z",
+      "last_observation": "2026-12-02",
       "note": "120 structured records. Poll inputs are labelled; qualitative/external/FEC context defaults to model effect NONE."
     },
     {
@@ -62496,11 +62482,11 @@
         "party": "D",
         "fec_candidate_id": "S6AL00518",
         "fec_name": "WESS, EVERETT W",
-        "receipts": 128570.16,
-        "disbursements": 118027.37,
-        "cash_on_hand": 10542.79,
-        "debts_owed_by": 70643.23,
-        "coverage_through": "2026-10-14",
+        "receipts": 134892.59,
+        "disbursements": 134892.59,
+        "cash_on_hand": 0.0,
+        "debts_owed_by": 0.0,
+        "coverage_through": "2026-12-01",
         "source": "https://www.fec.gov/data/candidate/S6AL00518/?cycle=2026&election_full=true",
         "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
       },
@@ -62510,11 +62496,11 @@
         "party": "R",
         "fec_candidate_id": "S6AL00476",
         "fec_name": "MOORE, FELIX BARRY",
-        "receipts": 4635925.74,
-        "disbursements": 4293858.11,
-        "cash_on_hand": 467199.29,
+        "receipts": 5090301.51,
+        "disbursements": 4544373.42,
+        "cash_on_hand": 671059.75,
         "debts_owed_by": 534459.39,
-        "coverage_through": "2026-10-14",
+        "coverage_through": "2026-11-23",
         "source": "https://www.fec.gov/data/candidate/S6AL00476/?cycle=2026&election_full=true",
         "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
       },
@@ -62580,7 +62566,7 @@
         "party": "D",
         "fec_candidate_id": "H4AZ01194",
         "fec_name": "SHAH, AMISH DR.",
-        "receipts": 5654453.93,
+        "receipts": 5636950.58,
         "disbursements": 5540210.49,
         "cash_on_hand": 206045.34,
         "debts_owed_by": 36998.11,
@@ -62762,11 +62748,11 @@
         "party": "R",
         "fec_candidate_id": "S6CO00507",
         "fec_name": "BAISLEY, MARK",
-        "receipts": 138210.47,
-        "disbursements": 110837.45,
-        "cash_on_hand": 27709.93,
+        "receipts": 138190.47,
+        "disbursements": 112247.45,
+        "cash_on_hand": 26279.93,
         "debts_owed_by": 0.0,
-        "coverage_through": "2026-10-14",
+        "coverage_through": "2026-12-02",
         "source": "https://www.fec.gov/data/candidate/S6CO00507/?cycle=2026&election_full=true",
         "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
       },
@@ -62804,11 +62790,11 @@
         "party": "D",
         "fec_candidate_id": "H6FL05193",
         "fec_name": "HOLLOWAY, LASHONDA J",
-        "receipts": 58546.29,
+        "receipts": 71604.69,
         "disbursements": 24880.85,
-        "cash_on_hand": 44105.44,
+        "cash_on_hand": 57163.84,
         "debts_owed_by": 10440.0,
-        "coverage_through": "2026-10-14",
+        "coverage_through": "2026-11-23",
         "source": "https://www.fec.gov/data/candidate/H6FL05193/?cycle=2026&election_full=true",
         "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
       },
@@ -63182,11 +63168,11 @@
         "party": "R",
         "fec_candidate_id": "H8FL27185",
         "fec_name": "SALAZAR, MARIA ELVIRA",
-        "receipts": 2519401.34,
-        "disbursements": 2249750.07,
-        "cash_on_hand": 1680478.41,
+        "receipts": 2775300.0,
+        "disbursements": 3882399.11,
+        "cash_on_hand": 303728.03,
         "debts_owed_by": 14300.0,
-        "coverage_through": "2026-10-14",
+        "coverage_through": "2026-11-23",
         "source": "https://www.fec.gov/data/candidate/H8FL27185/?cycle=2026&election_full=true",
         "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
       },
@@ -63266,11 +63252,11 @@
         "party": "R",
         "fec_candidate_id": "H2GA12121",
         "fec_name": "ALLEN, RICHARD W",
-        "receipts": 1265488.08,
-        "disbursements": 975580.08,
-        "cash_on_hand": 1464864.66,
+        "receipts": 1365356.23,
+        "disbursements": 1125681.71,
+        "cash_on_hand": 1414631.18,
         "debts_owed_by": 1639945.28,
-        "coverage_through": "2026-10-14",
+        "coverage_through": "2026-11-23",
         "source": "https://www.fec.gov/data/candidate/H2GA12121/?cycle=2026&election_full=true",
         "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
       },
@@ -63804,20 +63790,6 @@
         "debts_owed_by": 0.0,
         "coverage_through": "2026-10-14",
         "source": "https://www.fec.gov/data/candidate/S6MN00440/?cycle=2026&election_full=true",
-        "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
-      },
-      {
-        "race_code": "MN-SEN",
-        "candidate": "Michele Tafoya",
-        "party": "R",
-        "fec_candidate_id": "S6MN00556",
-        "fec_name": "TAFOYA, MICHELE",
-        "receipts": 46625.58,
-        "disbursements": 44745.68,
-        "cash_on_hand": 2211.0,
-        "debts_owed_by": 0.0,
-        "coverage_through": "2026-10-14",
-        "source": "https://www.fec.gov/data/candidate/S6MN00556/?cycle=2026&election_full=true",
         "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
       },
       {
@@ -65333,10 +65305,52 @@
         "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
       }
     ],
-    "matched_candidates": 860,
+    "matched_candidates": 859,
     "note": "Official FEC current-campaign summaries. Reporting periods travel with every dollar figure; unmatched candidates remain missing rather than guessed."
   },
   "campaign_signals": [
+    {
+      "id": "fec-S6CO00507-2026-12-02",
+      "date": "2026-12-02",
+      "category": "FUNDRAISING",
+      "race_code": "CO-SEN",
+      "geography": "CO-SEN",
+      "description": "FEC summary through 2026-12-02 records $138k receipts, $112k spending and $26k cash on hand for Mark Baisley.",
+      "source_name": "Federal Election Commission",
+      "source": "https://www.fec.gov/data/candidate/S6CO00507/?cycle=2026&election_full=true",
+      "provenance": "Official FEC current-campaign summary",
+      "model_effect": "NONE",
+      "importance": "high",
+      "confidence": "source-recorded"
+    },
+    {
+      "id": "fec-S6AL00518-2026-12-01",
+      "date": "2026-12-01",
+      "category": "FUNDRAISING",
+      "race_code": "AL-SEN",
+      "geography": "AL-SEN",
+      "description": "FEC summary through 2026-12-01 records $135k receipts, $135k spending and $0 cash on hand for Everett Wess.",
+      "source_name": "Federal Election Commission",
+      "source": "https://www.fec.gov/data/candidate/S6AL00518/?cycle=2026&election_full=true",
+      "provenance": "Official FEC current-campaign summary",
+      "model_effect": "NONE",
+      "importance": "high",
+      "confidence": "source-recorded"
+    },
+    {
+      "id": "fec-S6AL00476-2026-11-23",
+      "date": "2026-11-23",
+      "category": "FUNDRAISING",
+      "race_code": "AL-SEN",
+      "geography": "AL-SEN",
+      "description": "FEC summary through 2026-11-23 records $5.1m receipts, $4.5m spending and $671k cash on hand for Barry Moore.",
+      "source_name": "Federal Election Commission",
+      "source": "https://www.fec.gov/data/candidate/S6AL00476/?cycle=2026&election_full=true",
+      "provenance": "Official FEC current-campaign summary",
+      "model_effect": "NONE",
+      "importance": "high",
+      "confidence": "source-recorded"
+    },
     {
       "id": "fec-S4NJ00532-2026-11-23",
       "date": "2026-11-23",
@@ -65380,6 +65394,20 @@
       "confidence": "source-recorded"
     },
     {
+      "id": "fec-H6FL05193-2026-11-23",
+      "date": "2026-11-23",
+      "category": "FUNDRAISING",
+      "race_code": "FL-04",
+      "geography": "FL-04",
+      "description": "FEC summary through 2026-11-23 records $72k receipts, $25k spending and $57k cash on hand for LaShonda Holloway.",
+      "source_name": "Federal Election Commission",
+      "source": "https://www.fec.gov/data/candidate/H6FL05193/?cycle=2026&election_full=true",
+      "provenance": "Official FEC current-campaign summary",
+      "model_effect": "NONE",
+      "importance": "normal",
+      "confidence": "source-recorded"
+    },
+    {
       "id": "fec-H6FL15200-2026-11-23",
       "date": "2026-11-23",
       "category": "FUNDRAISING",
@@ -65402,6 +65430,34 @@
       "description": "FEC summary through 2026-11-23 records $1.1m receipts, $1.1m spending and $6k cash on hand for Kelly Kirschner.",
       "source_name": "Federal Election Commission",
       "source": "https://www.fec.gov/data/candidate/H6FL16158/?cycle=2026&election_full=true",
+      "provenance": "Official FEC current-campaign summary",
+      "model_effect": "NONE",
+      "importance": "normal",
+      "confidence": "source-recorded"
+    },
+    {
+      "id": "fec-H8FL27185-2026-11-23",
+      "date": "2026-11-23",
+      "category": "FUNDRAISING",
+      "race_code": "FL-27",
+      "geography": "FL-27",
+      "description": "FEC summary through 2026-11-23 records $2.8m receipts, $3.9m spending and $304k cash on hand for Maria Salazar.",
+      "source_name": "Federal Election Commission",
+      "source": "https://www.fec.gov/data/candidate/H8FL27185/?cycle=2026&election_full=true",
+      "provenance": "Official FEC current-campaign summary",
+      "model_effect": "NONE",
+      "importance": "normal",
+      "confidence": "source-recorded"
+    },
+    {
+      "id": "fec-H2GA12121-2026-11-23",
+      "date": "2026-11-23",
+      "category": "FUNDRAISING",
+      "race_code": "GA-12",
+      "geography": "GA-12",
+      "description": "FEC summary through 2026-11-23 records $1.4m receipts, $1.1m spending and $1.4m cash on hand for Rick Allen.",
+      "source_name": "Federal Election Commission",
+      "source": "https://www.fec.gov/data/candidate/H2GA12121/?cycle=2026&election_full=true",
       "provenance": "Official FEC current-campaign summary",
       "model_effect": "NONE",
       "importance": "normal",
@@ -66810,84 +66866,6 @@
       "race_code": "AL-02",
       "geography": "AL-02",
       "description": "Inside Elections changed AL-02 from Lean Republican to Tilt Republican.",
-      "source_name": "Inside Elections",
-      "source": "https://insideelections.com/ratings/house/",
-      "provenance": "Inside Elections public ratings API",
-      "model_effect": "NONE",
-      "confidence": "source-recorded"
-    },
-    {
-      "id": "rating-inside-WI-01-2026-10-29-Lean Republican",
-      "date": "2026-10-29",
-      "category": "RATING CHANGE",
-      "race_code": "WI-01",
-      "geography": "WI-01",
-      "description": "Inside Elections changed WI-01 from Likely Republican to Lean Republican.",
-      "source_name": "Inside Elections",
-      "source": "https://insideelections.com/ratings/house/",
-      "provenance": "Inside Elections public ratings API",
-      "model_effect": "NONE",
-      "confidence": "source-recorded"
-    },
-    {
-      "id": "rating-inside-VA-05-2026-10-29-Lean Republican",
-      "date": "2026-10-29",
-      "category": "RATING CHANGE",
-      "race_code": "VA-05",
-      "geography": "VA-05",
-      "description": "Inside Elections changed VA-05 from Likely Republican to Lean Republican.",
-      "source_name": "Inside Elections",
-      "source": "https://insideelections.com/ratings/house/",
-      "provenance": "Inside Elections public ratings API",
-      "model_effect": "NONE",
-      "confidence": "source-recorded"
-    },
-    {
-      "id": "rating-inside-TX-09-2026-10-29-Lean Republican",
-      "date": "2026-10-29",
-      "category": "RATING CHANGE",
-      "race_code": "TX-09",
-      "geography": "TX-09",
-      "description": "Inside Elections changed TX-09 from Likely Republican to Lean Republican.",
-      "source_name": "Inside Elections",
-      "source": "https://insideelections.com/ratings/house/",
-      "provenance": "Inside Elections public ratings API",
-      "model_effect": "NONE",
-      "confidence": "source-recorded"
-    },
-    {
-      "id": "rating-inside-OH-15-2026-10-29-Lean Republican",
-      "date": "2026-10-29",
-      "category": "RATING CHANGE",
-      "race_code": "OH-15",
-      "geography": "OH-15",
-      "description": "Inside Elections changed OH-15 from Likely Republican to Lean Republican.",
-      "source_name": "Inside Elections",
-      "source": "https://insideelections.com/ratings/house/",
-      "provenance": "Inside Elections public ratings API",
-      "model_effect": "NONE",
-      "confidence": "source-recorded"
-    },
-    {
-      "id": "rating-inside-MN-01-2026-10-29-Lean Republican",
-      "date": "2026-10-29",
-      "category": "RATING CHANGE",
-      "race_code": "MN-01",
-      "geography": "MN-01",
-      "description": "Inside Elections changed MN-01 from Likely Republican to Lean Republican.",
-      "source_name": "Inside Elections",
-      "source": "https://insideelections.com/ratings/house/",
-      "provenance": "Inside Elections public ratings API",
-      "model_effect": "NONE",
-      "confidence": "source-recorded"
-    },
-    {
-      "id": "rating-inside-AZ-02-2026-10-29-Lean Republican",
-      "date": "2026-10-29",
-      "category": "RATING CHANGE",
-      "race_code": "AZ-02",
-      "geography": "AZ-02",
-      "description": "Inside Elections changed AZ-02 from Likely Republican to Lean Republican.",
       "source_name": "Inside Elections",
       "source": "https://insideelections.com/ratings/house/",
       "provenance": "Inside Elections public ratings API",
@@ -77741,7 +77719,7 @@
       "gcb_polls.csv",
       "race_polls.csv"
     ],
-    "retrieved_at": "2026-12-02T10:50:40.452269Z",
+    "retrieved_at": "2026-12-03T15:02:51.372566Z",
     "note": "MIDTERM SIGNALS consumes factual/curated election inputs from the upstream repository, not its forecast probabilities. Numerical transformations and simulations are performed here."
   },
   "limitations": [
@@ -77760,12 +77738,25 @@
     "senate_expected_dem_seats": 0.0,
     "generic_ballot_d_minus_r": 0.0,
     "changed_inputs": [],
-    "previous_generated_at": "2026-12-01T02:00:32.337991Z"
+    "previous_generated_at": "2026-12-02T10:50:40.452269Z"
   },
   "briefing": {
     "thirty_second_read": "MIDTERM SIGNALS gives Democrats a 96% probability of House control and a 82% probability of Senate control. The current weighted generic congressional ballot is D+8.4. The House 80% Democratic-seat interval is 222–257; the Senate interval is 50–55."
   },
   "history_summaries": [
+    {
+      "file": "2026-12-03T150251Z.json",
+      "generated_at": "2026-12-03T15:02:51.372566Z",
+      "house": 0.9568,
+      "senate": 0.815,
+      "house_seats": 239.2,
+      "senate_seats": 52.3,
+      "generic_ballot_d_minus_r": 8.4,
+      "model": "MIDTERM SIGNALS baseline-v1.0",
+      "upstream_commit": "24db84ab8ef5dcf68f3e3994a29ded9dccc7840c",
+      "input_sha256": "b696421b6525cb2d13b88842f8b00b5b06787baa9d53bf42e85ea59f8cd34420",
+      "changed_inputs": []
+    },
     {
       "file": "2026-12-02T105040Z.json",
       "generated_at": "2026-12-02T10:50:40.452269Z",
