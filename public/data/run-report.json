@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T15:02:51.372566Z",
+  "generated_at": "2026-12-04T13:26:11.495628Z",
   "release": "PROD v1.0",
   "model": "MIDTERM SIGNALS baseline-v1.0",
   "upstream_commit": "24db84ab8ef5dcf68f3e3994a29ded9dccc7840c",
@@ -10,7 +10,7 @@
   "senate_contests": 35,
   "generic_ballot_polls": 64,
   "static_routes": 531,
-  "history_summaries": 122,
+  "history_summaries": 123,
   "history_persisted": true,
   "source_states": {
     "current": 3,
@@ -22,7 +22,7 @@
     "inside_elections_state": "current",
     "inside_elections_ratings": 470,
     "fec_state": "current",
-    "fec_matched_candidates": 859,
+    "fec_matched_candidates": 860,
     "public_money_records": 207,
     "campaign_signals": 120,
     "access_constraints": [
