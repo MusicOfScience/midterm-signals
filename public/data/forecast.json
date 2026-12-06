@@ -2,8 +2,8 @@
   "schema_version": "1.0.0",
   "model": "MIDTERM SIGNALS baseline-v1.0",
   "production_forecast": "published",
-  "generated_at": "2026-12-05T20:28:14.331319Z",
-  "data_refreshed_at": "2026-12-05T20:28:14.331319Z",
+  "generated_at": "2026-12-06T07:29:33.716422Z",
+  "data_refreshed_at": "2026-12-06T07:29:33.716422Z",
   "election_date": "2026-11-03",
   "days_to_election": 0,
   "summary": {
@@ -38891,11 +38891,11 @@
             "party": "D",
             "fec_candidate_id": "H8MA02041",
             "fec_name": "NEAL, RICHARD E",
-            "receipts": 3112617.01,
-            "disbursements": 5095425.77,
-            "cash_on_hand": 1878102.25,
+            "receipts": 3404690.11,
+            "disbursements": 5756100.22,
+            "cash_on_hand": 1509500.9,
             "debts_owed_by": 0.0,
-            "coverage_through": "2026-10-14",
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H8MA02041/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
@@ -39568,7 +39568,7 @@
             "party": "D",
             "fec_candidate_id": "H6MD01320",
             "fec_name": "SCHWARTZ, DANIEL",
-            "receipts": 1155041.26,
+            "receipts": 1155021.26,
             "disbursements": 1160536.35,
             "cash_on_hand": -4473.09,
             "debts_owed_by": 27477.16,
@@ -55773,11 +55773,11 @@
             "party": "D",
             "fec_candidate_id": "H6TX05189",
             "fec_name": "HOCKETT, CHELSEY ALEXANDRA",
-            "receipts": 56907.83,
-            "disbursements": -43669.28,
-            "cash_on_hand": 27222.7,
+            "receipts": 172111.84,
+            "disbursements": -98039.45,
+            "cash_on_hand": 169574.18,
             "debts_owed_by": 0.0,
-            "coverage_through": "2026-10-14",
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H6TX05189/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           },
@@ -55796,7 +55796,7 @@
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": true
+        "coverage_mismatch": false
       },
       "change": {
         "dem_probability": 0.0,
@@ -55953,16 +55953,16 @@
             "party": "R",
             "fec_candidate_id": "H6TX07151",
             "fec_name": "HALE, ALEXANDER",
-            "receipts": 115678.12,
-            "disbursements": 96559.1,
-            "cash_on_hand": 19119.02,
-            "debts_owed_by": 11606.4,
-            "coverage_through": "2026-10-14",
+            "receipts": 153380.06,
+            "disbursements": 152978.14,
+            "cash_on_hand": 401.92,
+            "debts_owed_by": 0.0,
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H6TX07151/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": true
+        "coverage_mismatch": false
       },
       "change": {
         "dem_probability": 0.0,
@@ -62267,7 +62267,7 @@
       "kind": "public Git repository",
       "state": "current",
       "url": "https://github.com/ElectIndex/26_us_forecast_data",
-      "last_success": "2026-12-05T20:28:14.331319Z",
+      "last_success": "2026-12-06T07:29:33.716422Z",
       "note": "Pinned by commit before each model run."
     },
     {
@@ -62300,7 +62300,7 @@
       "kind": "third-party forecast",
       "state": "current",
       "url": "https://insideelections.com/ratings/house/",
-      "last_success": "2026-12-05T20:28:20.323374Z",
+      "last_success": "2026-12-06T07:29:43.179448Z",
       "last_observation": "2026-10-29",
       "note": "470 native race ratings via public API; no model effect."
     },
@@ -62334,7 +62334,7 @@
       "kind": "campaign finance",
       "state": "current",
       "url": "https://www.fec.gov/data/",
-      "last_success": "2026-12-05T20:28:21.745753Z",
+      "last_success": "2026-12-06T07:29:45.349908Z",
       "last_observation": "2026-12-31",
       "note": "Official bulk adapter; 860 candidate summaries matched to production candidates."
     },
@@ -62343,7 +62343,7 @@
       "label": "Campaign signals",
       "kind": "structured election intelligence",
       "state": "current",
-      "last_success": "2026-12-05T20:28:20.323374Z",
+      "last_success": "2026-12-06T07:29:43.179448Z",
       "last_observation": "2026-12-03",
       "note": "120 structured records. Poll inputs are labelled; qualitative/external/FEC context defaults to model effect NONE."
     },
@@ -77850,7 +77850,7 @@
       "gcb_polls.csv",
       "race_polls.csv"
     ],
-    "retrieved_at": "2026-12-05T20:28:14.331319Z",
+    "retrieved_at": "2026-12-06T07:29:33.716422Z",
     "note": "MIDTERM SIGNALS consumes factual/curated election inputs from the upstream repository, not its forecast probabilities. Numerical transformations and simulations are performed here."
   },
   "limitations": [
@@ -77869,12 +77869,25 @@
     "senate_expected_dem_seats": 0.0,
     "generic_ballot_d_minus_r": 0.0,
     "changed_inputs": [],
-    "previous_generated_at": "2026-12-05T07:43:40.717107Z"
+    "previous_generated_at": "2026-12-05T20:28:14.331319Z"
   },
   "briefing": {
     "thirty_second_read": "MIDTERM SIGNALS gives Democrats a 96% probability of House control and a 82% probability of Senate control. The current weighted generic congressional ballot is D+8.4. The House 80% Democratic-seat interval is 222–257; the Senate interval is 50–55."
   },
   "history_summaries": [
+    {
+      "file": "2026-12-06T072933Z.json",
+      "generated_at": "2026-12-06T07:29:33.716422Z",
+      "house": 0.9568,
+      "senate": 0.815,
+      "house_seats": 239.2,
+      "senate_seats": 52.3,
+      "generic_ballot_d_minus_r": 8.4,
+      "model": "MIDTERM SIGNALS baseline-v1.0",
+      "upstream_commit": "24db84ab8ef5dcf68f3e3994a29ded9dccc7840c",
+      "input_sha256": "b696421b6525cb2d13b88842f8b00b5b06787baa9d53bf42e85ea59f8cd34420",
+      "changed_inputs": []
+    },
     {
       "file": "2026-12-05T202814Z.json",
       "generated_at": "2026-12-05T20:28:14.331319Z",
