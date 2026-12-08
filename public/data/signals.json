@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T01:58:36.975601Z",
+  "generated_at": "2026-12-08T23:31:55.855851Z",
   "signals": [
     {
       "id": "fec-S6FL00640-2026-12-03",
@@ -371,7 +371,7 @@
       "category": "FUNDRAISING",
       "race_code": "IA-01",
       "geography": "IA-01",
-      "description": "FEC summary through 2026-11-23 records $9.7m receipts, $9.8m spending and $262k cash on hand for Mariannette Miller-Meeks.",
+      "description": "FEC summary through 2026-11-23 records $9.7m receipts, $9.8m spending and $260k cash on hand for Mariannette Miller-Meeks.",
       "source_name": "Federal Election Commission",
       "source": "https://www.fec.gov/data/candidate/H8IA02043/?cycle=2026&election_full=true",
       "provenance": "Official FEC current-campaign summary",

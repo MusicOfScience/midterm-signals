@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T01:58:36.975601Z",
+  "generated_at": "2026-12-08T23:31:55.855851Z",
   "sources": [
     {
       "id": "upstream_input_mirror",
@@ -7,7 +7,7 @@
       "kind": "public Git repository",
       "state": "current",
       "url": "https://github.com/ElectIndex/26_us_forecast_data",
-      "last_success": "2026-12-08T01:58:30.731106Z",
+      "last_success": "2026-12-08T23:31:48.330569Z",
       "note": "Pinned by commit before each model run."
     },
     {
@@ -40,7 +40,7 @@
       "kind": "third-party forecast",
       "state": "current",
       "url": "https://insideelections.com/ratings/house/",
-      "last_success": "2026-12-08T01:58:36.975601Z",
+      "last_success": "2026-12-08T23:31:55.855851Z",
       "last_observation": "2026-10-29",
       "note": "470 native race ratings via public API; no model effect."
     },
@@ -74,7 +74,7 @@
       "kind": "campaign finance",
       "state": "current",
       "url": "https://www.fec.gov/data/",
-      "last_success": "2026-12-08T01:58:39.239875Z",
+      "last_success": "2026-12-08T23:31:58.305920Z",
       "last_observation": "2026-12-31",
       "note": "Official bulk adapter; 860 candidate summaries matched to production candidates."
     },
@@ -83,7 +83,7 @@
       "label": "Campaign signals",
       "kind": "structured election intelligence",
       "state": "current",
-      "last_success": "2026-12-08T01:58:36.975601Z",
+      "last_success": "2026-12-08T23:31:55.855851Z",
       "last_observation": "2026-12-03",
       "note": "120 structured records. Poll inputs are labelled; qualitative/external/FEC context defaults to model effect NONE."
     },

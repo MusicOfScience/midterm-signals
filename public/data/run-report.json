@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T01:58:30.731106Z",
+  "generated_at": "2026-12-08T23:31:48.330569Z",
   "release": "PROD v1.0",
   "model": "MIDTERM SIGNALS baseline-v1.0",
   "upstream_commit": "24db84ab8ef5dcf68f3e3994a29ded9dccc7840c",
@@ -10,7 +10,7 @@
   "senate_contests": 35,
   "generic_ballot_polls": 64,
   "static_routes": 531,
-  "history_summaries": 129,
+  "history_summaries": 130,
   "history_persisted": true,
   "source_states": {
     "current": 3,
