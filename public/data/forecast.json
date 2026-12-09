@@ -2,8 +2,8 @@
   "schema_version": "1.0.0",
   "model": "MIDTERM SIGNALS baseline-v1.0",
   "production_forecast": "published",
-  "generated_at": "2026-12-08T23:31:48.330569Z",
-  "data_refreshed_at": "2026-12-08T23:31:48.330569Z",
+  "generated_at": "2026-12-09T11:18:24.609063Z",
+  "data_refreshed_at": "2026-12-09T11:18:24.609063Z",
   "election_date": "2026-11-03",
   "days_to_election": 0,
   "summary": {
@@ -34151,11 +34151,11 @@
             "party": "D",
             "fec_candidate_id": "H6GA10183",
             "fec_name": "DELANCY, PAMELA MRS",
-            "receipts": 78669.71,
+            "receipts": 79369.71,
             "disbursements": 44421.38,
-            "cash_on_hand": 24291.66,
+            "cash_on_hand": 700.0,
             "debts_owed_by": 0.0,
-            "coverage_through": "2026-10-14",
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H6GA10183/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           },
@@ -34174,7 +34174,7 @@
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": true
+        "coverage_mismatch": false
       },
       "change": {
         "dem_probability": 0.0,
@@ -37968,16 +37968,16 @@
             "party": "R",
             "fec_candidate_id": "H6KY03223",
             "fec_name": "RODRIGUEZ, MARIA TERESA",
-            "receipts": 84148.7,
-            "disbursements": 43767.87,
-            "cash_on_hand": 40280.83,
+            "receipts": 88118.7,
+            "disbursements": 70764.84,
+            "cash_on_hand": 17253.86,
             "debts_owed_by": 0.0,
-            "coverage_through": "2026-10-14",
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H6KY03223/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": true
+        "coverage_mismatch": false
       },
       "change": {
         "dem_probability": 0.0,
@@ -39126,16 +39126,16 @@
             "party": "R",
             "fec_candidate_id": "H6MA04140",
             "fec_name": "STALCUP, THOMAS PHD",
-            "receipts": 26644.26,
-            "disbursements": 26473.3,
-            "cash_on_hand": 170.96,
+            "receipts": 27044.26,
+            "disbursements": 26490.2,
+            "cash_on_hand": 554.06,
             "debts_owed_by": 0.0,
-            "coverage_through": "2026-10-14",
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H6MA04140/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": true
+        "coverage_mismatch": false
       },
       "change": {
         "dem_probability": 0.0,
@@ -39568,11 +39568,11 @@
             "party": "D",
             "fec_candidate_id": "H6MD01320",
             "fec_name": "SCHWARTZ, DANIEL",
-            "receipts": 1291645.37,
-            "disbursements": 1164506.16,
-            "cash_on_hand": 127139.21,
+            "receipts": 1461076.84,
+            "disbursements": 1474563.96,
+            "cash_on_hand": -13487.12,
             "debts_owed_by": 27477.16,
-            "coverage_through": "2026-10-14",
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H6MD01320/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           },
@@ -39591,7 +39591,7 @@
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": true
+        "coverage_mismatch": false
       },
       "change": {
         "dem_probability": 0.0,
@@ -56588,11 +56588,11 @@
             "party": "D",
             "fec_candidate_id": "H6TX14181",
             "fec_name": "BARTIE, THURMAN BILL MR",
-            "receipts": 39403.19,
-            "disbursements": 38564.42,
-            "cash_on_hand": 4754.11,
+            "receipts": 39903.19,
+            "disbursements": 45178.04,
+            "cash_on_hand": -1359.51,
             "debts_owed_by": 0.0,
-            "coverage_through": "2026-10-14",
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H6TX14181/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           },
@@ -56611,7 +56611,7 @@
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": true
+        "coverage_mismatch": false
       },
       "change": {
         "dem_probability": 0.0,
@@ -62267,7 +62267,7 @@
       "kind": "public Git repository",
       "state": "current",
       "url": "https://github.com/ElectIndex/26_us_forecast_data",
-      "last_success": "2026-12-08T23:31:48.330569Z",
+      "last_success": "2026-12-09T11:18:24.609063Z",
       "note": "Pinned by commit before each model run."
     },
     {
@@ -62300,7 +62300,7 @@
       "kind": "third-party forecast",
       "state": "current",
       "url": "https://insideelections.com/ratings/house/",
-      "last_success": "2026-12-08T23:31:55.855851Z",
+      "last_success": "2026-12-09T11:18:32.539849Z",
       "last_observation": "2026-10-29",
       "note": "470 native race ratings via public API; no model effect."
     },
@@ -62334,7 +62334,7 @@
       "kind": "campaign finance",
       "state": "current",
       "url": "https://www.fec.gov/data/",
-      "last_success": "2026-12-08T23:31:58.305920Z",
+      "last_success": "2026-12-09T11:18:34.724756Z",
       "last_observation": "2026-12-31",
       "note": "Official bulk adapter; 860 candidate summaries matched to production candidates."
     },
@@ -62343,7 +62343,7 @@
       "label": "Campaign signals",
       "kind": "structured election intelligence",
       "state": "current",
-      "last_success": "2026-12-08T23:31:55.855851Z",
+      "last_success": "2026-12-09T11:18:32.539849Z",
       "last_observation": "2026-12-03",
       "note": "120 structured records. Poll inputs are labelled; qualitative/external/FEC context defaults to model effect NONE."
     },
@@ -77850,7 +77850,7 @@
       "gcb_polls.csv",
       "race_polls.csv"
     ],
-    "retrieved_at": "2026-12-08T23:31:48.330569Z",
+    "retrieved_at": "2026-12-09T11:18:24.609063Z",
     "note": "MIDTERM SIGNALS consumes factual/curated election inputs from the upstream repository, not its forecast probabilities. Numerical transformations and simulations are performed here."
   },
   "limitations": [
@@ -77869,12 +77869,25 @@
     "senate_expected_dem_seats": 0.0,
     "generic_ballot_d_minus_r": 0.0,
     "changed_inputs": [],
-    "previous_generated_at": "2026-12-08T01:58:30.731106Z"
+    "previous_generated_at": "2026-12-08T23:31:48.330569Z"
   },
   "briefing": {
     "thirty_second_read": "MIDTERM SIGNALS gives Democrats a 96% probability of House control and a 82% probability of Senate control. The current weighted generic congressional ballot is D+8.4. The House 80% Democratic-seat interval is 222–257; the Senate interval is 50–55."
   },
   "history_summaries": [
+    {
+      "file": "2026-12-09T111824Z.json",
+      "generated_at": "2026-12-09T11:18:24.609063Z",
+      "house": 0.9568,
+      "senate": 0.815,
+      "house_seats": 239.2,
+      "senate_seats": 52.3,
+      "generic_ballot_d_minus_r": 8.4,
+      "model": "MIDTERM SIGNALS baseline-v1.0",
+      "upstream_commit": "24db84ab8ef5dcf68f3e3994a29ded9dccc7840c",
+      "input_sha256": "b696421b6525cb2d13b88842f8b00b5b06787baa9d53bf42e85ea59f8cd34420",
+      "changed_inputs": []
+    },
     {
       "file": "2026-12-08T233148Z.json",
       "generated_at": "2026-12-08T23:31:48.330569Z",
