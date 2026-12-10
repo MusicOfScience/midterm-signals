@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T11:18:32.539849Z",
+  "generated_at": "2026-12-10T02:59:21.729207Z",
   "inside_elections": {
     "name": "Inside Elections",
     "id": "inside_elections",
@@ -10,7 +10,7 @@
       "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
       "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_senate_year=2026_district=all_clean.json"
     ],
-    "last_updated": "2026-10-29",
+    "last_updated": "2026-12-09",
     "ratings_count": 470,
     "chambers": [
       "house",
@@ -18,6 +18,30 @@
     ],
     "note": "Native public ratings imported from the API links exposed on Inside Elections ratings pages; ratings remain external and never alter MIDTERM SIGNALS probabilities.",
     "race_ratings": {
+      "LA-06": {
+        "rating": "Likely Republican",
+        "state": "current",
+        "source": "https://insideelections.com/ratings/house/",
+        "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
+        "updated_at": "2026-12-09",
+        "shift": "left",
+        "previous_rating": "Solid Republican",
+        "open": true,
+        "special": false,
+        "native_scale": true
+      },
+      "LA-05": {
+        "rating": "Likely Republican",
+        "state": "current",
+        "source": "https://insideelections.com/ratings/house/",
+        "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
+        "updated_at": "2026-12-09",
+        "shift": "left",
+        "previous_rating": "Solid Republican",
+        "open": true,
+        "special": false,
+        "native_scale": true
+      },
       "CA-45": {
         "rating": "Solid Democrat",
         "state": "current",
@@ -858,18 +882,6 @@
         "special": false,
         "native_scale": true
       },
-      "LA-06": {
-        "rating": "Solid Republican",
-        "state": "current",
-        "source": "https://insideelections.com/ratings/house/",
-        "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
-        "updated_at": "2026-06-04",
-        "shift": "right",
-        "previous_rating": "Solid Democrat",
-        "open": true,
-        "special": false,
-        "native_scale": true
-      },
       "WA-03": {
         "rating": "Toss-up",
         "state": "current",
@@ -1183,18 +1195,6 @@
         "native_scale": true
       },
       "GA-11": {
-        "rating": "Solid Republican",
-        "state": "current",
-        "source": "https://insideelections.com/ratings/house/",
-        "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
-        "updated_at": "2026-02-05",
-        "shift": "no-change",
-        "previous_rating": "Solid Republican",
-        "open": true,
-        "special": false,
-        "native_scale": true
-      },
-      "LA-05": {
         "rating": "Solid Republican",
         "state": "current",
         "source": "https://insideelections.com/ratings/house/",
@@ -5679,7 +5679,7 @@
         "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_senate_year=2026_district=all_clean.json"
       ],
-      "last_updated": "2026-10-29",
+      "last_updated": "2026-12-09",
       "ratings_count": 470,
       "chambers": [
         "house",

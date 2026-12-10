@@ -2,8 +2,8 @@
   "schema_version": "1.0.0",
   "model": "MIDTERM SIGNALS baseline-v1.0",
   "production_forecast": "published",
-  "generated_at": "2026-12-09T11:18:24.609063Z",
-  "data_refreshed_at": "2026-12-09T11:18:24.609063Z",
+  "generated_at": "2026-12-10T02:59:14.464356Z",
+  "data_refreshed_at": "2026-12-10T02:59:14.464356Z",
   "election_date": "2026-11-03",
   "days_to_election": 0,
   "summary": {
@@ -38703,12 +38703,12 @@
       "same_party": null,
       "external_forecasters": {
         "Inside Elections": {
-          "rating": "Solid Republican",
+          "rating": "Likely Republican",
           "state": "current",
           "source": "https://insideelections.com/ratings/house/",
           "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
-          "updated_at": "2026-02-05",
-          "shift": "no-change",
+          "updated_at": "2026-12-09",
+          "shift": "left",
           "previous_rating": "Solid Republican",
           "open": true,
           "special": false,
@@ -38786,13 +38786,13 @@
       "same_party": null,
       "external_forecasters": {
         "Inside Elections": {
-          "rating": "Solid Republican",
+          "rating": "Likely Republican",
           "state": "current",
           "source": "https://insideelections.com/ratings/house/",
           "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
-          "updated_at": "2026-06-04",
-          "shift": "right",
-          "previous_rating": "Solid Democrat",
+          "updated_at": "2026-12-09",
+          "shift": "left",
+          "previous_rating": "Solid Republican",
           "open": true,
           "special": false,
           "native_scale": true
@@ -62267,7 +62267,7 @@
       "kind": "public Git repository",
       "state": "current",
       "url": "https://github.com/ElectIndex/26_us_forecast_data",
-      "last_success": "2026-12-09T11:18:24.609063Z",
+      "last_success": "2026-12-10T02:59:14.464356Z",
       "note": "Pinned by commit before each model run."
     },
     {
@@ -62300,8 +62300,8 @@
       "kind": "third-party forecast",
       "state": "current",
       "url": "https://insideelections.com/ratings/house/",
-      "last_success": "2026-12-09T11:18:32.539849Z",
-      "last_observation": "2026-10-29",
+      "last_success": "2026-12-10T02:59:21.729207Z",
+      "last_observation": "2026-12-09",
       "note": "470 native race ratings via public API; no model effect."
     },
     {
@@ -62334,7 +62334,7 @@
       "kind": "campaign finance",
       "state": "current",
       "url": "https://www.fec.gov/data/",
-      "last_success": "2026-12-09T11:18:34.724756Z",
+      "last_success": "2026-12-10T02:59:23.864960Z",
       "last_observation": "2026-12-31",
       "note": "Official bulk adapter; 860 candidate summaries matched to production candidates."
     },
@@ -62343,8 +62343,8 @@
       "label": "Campaign signals",
       "kind": "structured election intelligence",
       "state": "current",
-      "last_success": "2026-12-09T11:18:32.539849Z",
-      "last_observation": "2026-12-03",
+      "last_success": "2026-12-10T02:59:21.729207Z",
+      "last_observation": "2026-12-09",
       "note": "120 structured records. Poll inputs are labelled; qualitative/external/FEC context defaults to model effect NONE."
     },
     {
@@ -62379,7 +62379,7 @@
           "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
           "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_senate_year=2026_district=all_clean.json"
         ],
-        "last_updated": "2026-10-29",
+        "last_updated": "2026-12-09",
         "ratings_count": 470,
         "chambers": [
           "house",
@@ -65324,6 +65324,32 @@
   },
   "campaign_signals": [
     {
+      "id": "rating-inside-LA-06-2026-12-09-Likely Republican",
+      "date": "2026-12-09",
+      "category": "RATING CHANGE",
+      "race_code": "LA-06",
+      "geography": "LA-06",
+      "description": "Inside Elections changed LA-06 from Solid Republican to Likely Republican.",
+      "source_name": "Inside Elections",
+      "source": "https://insideelections.com/ratings/house/",
+      "provenance": "Inside Elections public ratings API",
+      "model_effect": "NONE",
+      "confidence": "source-recorded"
+    },
+    {
+      "id": "rating-inside-LA-05-2026-12-09-Likely Republican",
+      "date": "2026-12-09",
+      "category": "RATING CHANGE",
+      "race_code": "LA-05",
+      "geography": "LA-05",
+      "description": "Inside Elections changed LA-05 from Solid Republican to Likely Republican.",
+      "source_name": "Inside Elections",
+      "source": "https://insideelections.com/ratings/house/",
+      "provenance": "Inside Elections public ratings API",
+      "model_effect": "NONE",
+      "confidence": "source-recorded"
+    },
+    {
       "id": "fec-S6FL00640-2026-12-03",
       "date": "2026-12-03",
       "category": "FUNDRAISING",
@@ -66970,34 +66996,6 @@
       "description": "FEC summary through 2026-11-23 records $7.8m receipts, $7.6m spending and $266k cash on hand for Gabe Evans.",
       "source_name": "Federal Election Commission",
       "source": "https://www.fec.gov/data/candidate/H4CO08034/?cycle=2026&election_full=true",
-      "provenance": "Official FEC current-campaign summary",
-      "model_effect": "NONE",
-      "importance": "normal",
-      "confidence": "source-recorded"
-    },
-    {
-      "id": "fec-H6FL05193-2026-11-23",
-      "date": "2026-11-23",
-      "category": "FUNDRAISING",
-      "race_code": "FL-04",
-      "geography": "FL-04",
-      "description": "FEC summary through 2026-11-23 records $72k receipts, $25k spending and $57k cash on hand for LaShonda Holloway.",
-      "source_name": "Federal Election Commission",
-      "source": "https://www.fec.gov/data/candidate/H6FL05193/?cycle=2026&election_full=true",
-      "provenance": "Official FEC current-campaign summary",
-      "model_effect": "NONE",
-      "importance": "normal",
-      "confidence": "source-recorded"
-    },
-    {
-      "id": "fec-H2FL04211-2026-11-23",
-      "date": "2026-11-23",
-      "category": "FUNDRAISING",
-      "race_code": "FL-04",
-      "geography": "FL-04",
-      "description": "FEC summary through 2026-11-23 records $2.8m receipts, $2.7m spending and $610k cash on hand for Aaron Bean.",
-      "source_name": "Federal Election Commission",
-      "source": "https://www.fec.gov/data/candidate/H2FL04211/?cycle=2026&election_full=true",
       "provenance": "Official FEC current-campaign summary",
       "model_effect": "NONE",
       "importance": "normal",
@@ -77850,7 +77848,7 @@
       "gcb_polls.csv",
       "race_polls.csv"
     ],
-    "retrieved_at": "2026-12-09T11:18:24.609063Z",
+    "retrieved_at": "2026-12-10T02:59:14.464356Z",
     "note": "MIDTERM SIGNALS consumes factual/curated election inputs from the upstream repository, not its forecast probabilities. Numerical transformations and simulations are performed here."
   },
   "limitations": [
@@ -77869,12 +77867,25 @@
     "senate_expected_dem_seats": 0.0,
     "generic_ballot_d_minus_r": 0.0,
     "changed_inputs": [],
-    "previous_generated_at": "2026-12-08T23:31:48.330569Z"
+    "previous_generated_at": "2026-12-09T11:18:24.609063Z"
   },
   "briefing": {
     "thirty_second_read": "MIDTERM SIGNALS gives Democrats a 96% probability of House control and a 82% probability of Senate control. The current weighted generic congressional ballot is D+8.4. The House 80% Democratic-seat interval is 222–257; the Senate interval is 50–55."
   },
   "history_summaries": [
+    {
+      "file": "2026-12-10T025914Z.json",
+      "generated_at": "2026-12-10T02:59:14.464356Z",
+      "house": 0.9568,
+      "senate": 0.815,
+      "house_seats": 239.2,
+      "senate_seats": 52.3,
+      "generic_ballot_d_minus_r": 8.4,
+      "model": "MIDTERM SIGNALS baseline-v1.0",
+      "upstream_commit": "24db84ab8ef5dcf68f3e3994a29ded9dccc7840c",
+      "input_sha256": "b696421b6525cb2d13b88842f8b00b5b06787baa9d53bf42e85ea59f8cd34420",
+      "changed_inputs": []
+    },
     {
       "file": "2026-12-09T111824Z.json",
       "generated_at": "2026-12-09T11:18:24.609063Z",
