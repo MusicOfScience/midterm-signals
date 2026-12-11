@@ -2,8 +2,8 @@
   "schema_version": "1.0.0",
   "model": "MIDTERM SIGNALS baseline-v1.0",
   "production_forecast": "published",
-  "generated_at": "2026-12-10T02:59:14.464356Z",
-  "data_refreshed_at": "2026-12-10T02:59:14.464356Z",
+  "generated_at": "2026-12-11T05:51:41.154724Z",
+  "data_refreshed_at": "2026-12-11T05:51:41.154724Z",
   "election_date": "2026-11-03",
   "days_to_election": 0,
   "summary": {
@@ -36343,16 +36343,16 @@
             "party": "R",
             "fec_candidate_id": "H8IL16153",
             "fec_name": "MARTER, JAMES THOMAS",
-            "receipts": 214272.03,
-            "disbursements": 180483.44,
-            "cash_on_hand": 37832.43,
+            "receipts": 249521.73,
+            "disbursements": 253164.37,
+            "cash_on_hand": 401.2,
             "debts_owed_by": 31883.7,
-            "coverage_through": "2026-10-14",
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H8IL16153/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": true
+        "coverage_mismatch": false
       },
       "change": {
         "dem_probability": 0.0,
@@ -42032,9 +42032,9 @@
             "party": "D",
             "fec_candidate_id": "H8MN05239",
             "fec_name": "OMAR, ILHAN",
-            "receipts": 9817932.68,
-            "disbursements": 5599051.02,
-            "cash_on_hand": 4543102.29,
+            "receipts": 9877902.56,
+            "disbursements": 7398866.51,
+            "cash_on_hand": 2803256.68,
             "debts_owed_by": 0.0,
             "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H8MN05239/?cycle=2026&election_full=true",
@@ -62267,7 +62267,7 @@
       "kind": "public Git repository",
       "state": "current",
       "url": "https://github.com/ElectIndex/26_us_forecast_data",
-      "last_success": "2026-12-10T02:59:14.464356Z",
+      "last_success": "2026-12-11T05:51:41.154724Z",
       "note": "Pinned by commit before each model run."
     },
     {
@@ -62300,7 +62300,7 @@
       "kind": "third-party forecast",
       "state": "current",
       "url": "https://insideelections.com/ratings/house/",
-      "last_success": "2026-12-10T02:59:21.729207Z",
+      "last_success": "2026-12-11T05:51:47.510352Z",
       "last_observation": "2026-12-09",
       "note": "470 native race ratings via public API; no model effect."
     },
@@ -62334,7 +62334,7 @@
       "kind": "campaign finance",
       "state": "current",
       "url": "https://www.fec.gov/data/",
-      "last_success": "2026-12-10T02:59:23.864960Z",
+      "last_success": "2026-12-11T05:51:49.797220Z",
       "last_observation": "2026-12-31",
       "note": "Official bulk adapter; 860 candidate summaries matched to production candidates."
     },
@@ -62343,7 +62343,7 @@
       "label": "Campaign signals",
       "kind": "structured election intelligence",
       "state": "current",
-      "last_success": "2026-12-10T02:59:21.729207Z",
+      "last_success": "2026-12-11T05:51:47.510352Z",
       "last_observation": "2026-12-09",
       "note": "120 structured records. Poll inputs are labelled; qualitative/external/FEC context defaults to model effect NONE."
     },
@@ -77848,7 +77848,7 @@
       "gcb_polls.csv",
       "race_polls.csv"
     ],
-    "retrieved_at": "2026-12-10T02:59:14.464356Z",
+    "retrieved_at": "2026-12-11T05:51:41.154724Z",
     "note": "MIDTERM SIGNALS consumes factual/curated election inputs from the upstream repository, not its forecast probabilities. Numerical transformations and simulations are performed here."
   },
   "limitations": [
@@ -77867,12 +77867,25 @@
     "senate_expected_dem_seats": 0.0,
     "generic_ballot_d_minus_r": 0.0,
     "changed_inputs": [],
-    "previous_generated_at": "2026-12-09T11:18:24.609063Z"
+    "previous_generated_at": "2026-12-10T02:59:14.464356Z"
   },
   "briefing": {
     "thirty_second_read": "MIDTERM SIGNALS gives Democrats a 96% probability of House control and a 82% probability of Senate control. The current weighted generic congressional ballot is D+8.4. The House 80% Democratic-seat interval is 222–257; the Senate interval is 50–55."
   },
   "history_summaries": [
+    {
+      "file": "2026-12-11T055141Z.json",
+      "generated_at": "2026-12-11T05:51:41.154724Z",
+      "house": 0.9568,
+      "senate": 0.815,
+      "house_seats": 239.2,
+      "senate_seats": 52.3,
+      "generic_ballot_d_minus_r": 8.4,
+      "model": "MIDTERM SIGNALS baseline-v1.0",
+      "upstream_commit": "24db84ab8ef5dcf68f3e3994a29ded9dccc7840c",
+      "input_sha256": "b696421b6525cb2d13b88842f8b00b5b06787baa9d53bf42e85ea59f8cd34420",
+      "changed_inputs": []
+    },
     {
       "file": "2026-12-10T025914Z.json",
       "generated_at": "2026-12-10T02:59:14.464356Z",

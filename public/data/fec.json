@@ -4,7 +4,7 @@
   "mode": "official bulk data",
   "url": "https://www.fec.gov/data/",
   "bulk_url": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip",
-  "last_success": "2026-12-10T02:59:23.864960Z",
+  "last_success": "2026-12-11T05:51:49.797220Z",
   "latest_coverage": "2026-12-31",
   "matched_candidates": 860,
   "note": "Official FEC current-campaign summaries. Reporting periods travel with every dollar figure; unmatched candidates remain missing rather than guessed.",
@@ -4719,11 +4719,11 @@
       "party": "R",
       "fec_candidate_id": "H8IL16153",
       "fec_name": "MARTER, JAMES THOMAS",
-      "receipts": 214272.03,
-      "disbursements": 180483.44,
-      "cash_on_hand": 37832.43,
+      "receipts": 249521.73,
+      "disbursements": 253164.37,
+      "cash_on_hand": 401.2,
       "debts_owed_by": 31883.7,
-      "coverage_through": "2026-10-14",
+      "coverage_through": "2026-11-23",
       "source": "https://www.fec.gov/data/candidate/H8IL16153/?cycle=2026&election_full=true",
       "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
     },
@@ -6343,9 +6343,9 @@
       "party": "D",
       "fec_candidate_id": "H8MN05239",
       "fec_name": "OMAR, ILHAN",
-      "receipts": 9817932.68,
-      "disbursements": 5599051.02,
-      "cash_on_hand": 4543102.29,
+      "receipts": 9877902.56,
+      "disbursements": 7398866.51,
+      "cash_on_hand": 2803256.68,
       "debts_owed_by": 0.0,
       "coverage_through": "2026-11-23",
       "source": "https://www.fec.gov/data/candidate/H8MN05239/?cycle=2026&election_full=true",
@@ -12050,6 +12050,6 @@
       "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
     }
   ],
-  "generated_at": "2026-12-10T02:59:21.729207Z",
+  "generated_at": "2026-12-11T05:51:47.510352Z",
   "model_effect": "NONE"
 }
