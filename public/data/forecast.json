@@ -2,8 +2,8 @@
   "schema_version": "1.0.0",
   "model": "MIDTERM SIGNALS baseline-v1.0",
   "production_forecast": "published",
-  "generated_at": "2026-12-11T05:51:41.154724Z",
-  "data_refreshed_at": "2026-12-11T05:51:41.154724Z",
+  "generated_at": "2026-12-12T05:51:41.677320Z",
+  "data_refreshed_at": "2026-12-12T05:51:41.677320Z",
   "election_date": "2026-11-03",
   "days_to_election": 0,
   "summary": {
@@ -18988,11 +18988,11 @@
             "party": "D",
             "fec_candidate_id": "S6MT00253",
             "fec_name": "BANKHEAD, ALANI INES",
-            "receipts": 190564.71,
-            "disbursements": 167744.91,
-            "cash_on_hand": 22819.8,
+            "receipts": 217295.29,
+            "disbursements": 209837.11,
+            "cash_on_hand": 7458.18,
             "debts_owed_by": 0.0,
-            "coverage_through": "2026-10-14",
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/S6MT00253/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           },
@@ -19011,7 +19011,7 @@
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": true
+        "coverage_mismatch": false
       },
       "change": {
         "dem_probability": 0.0,
@@ -25006,8 +25006,8 @@
             "party": "D",
             "fec_candidate_id": "H6AZ06099",
             "fec_name": "MENDOZA, JOANNA",
-            "receipts": 12049211.1,
-            "disbursements": 11973062.47,
+            "receipts": 12049264.37,
+            "disbursements": 11973115.74,
             "cash_on_hand": 76148.63,
             "debts_owed_by": 387879.77,
             "coverage_through": "2026-11-23",
@@ -42199,7 +42199,7 @@
             "fec_candidate_id": "H6MN07312",
             "fec_name": "OSBERG, ERIK",
             "receipts": 627978.73,
-            "disbursements": 573475.21,
+            "disbursements": 574351.07,
             "cash_on_hand": 54503.52,
             "debts_owed_by": 8961.6,
             "coverage_through": "2026-11-23",
@@ -51569,16 +51569,16 @@
             "party": "R",
             "fec_candidate_id": "H6OR01308",
             "fec_name": "KAHL, BARBARA J DR DVM",
-            "receipts": 17728.49,
-            "disbursements": 11616.21,
-            "cash_on_hand": 5412.46,
+            "receipts": 19272.96,
+            "disbursements": 15386.21,
+            "cash_on_hand": 3186.93,
             "debts_owed_by": 10869.62,
-            "coverage_through": "2026-10-14",
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H6OR01308/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": true
+        "coverage_mismatch": false
       },
       "change": {
         "dem_probability": 0.0,
@@ -60799,11 +60799,11 @@
             "party": "D",
             "fec_candidate_id": "H6WA04190",
             "fec_name": "DURESKY, JOHN",
-            "receipts": 459019.84,
-            "disbursements": 375328.59,
-            "cash_on_hand": 83691.25,
+            "receipts": 501727.23,
+            "disbursements": 479163.49,
+            "cash_on_hand": 22563.74,
             "debts_owed_by": 600.0,
-            "coverage_through": "2026-10-14",
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H6WA04190/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           },
@@ -60822,7 +60822,7 @@
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": true
+        "coverage_mismatch": false
       },
       "change": {
         "dem_probability": 0.0,
@@ -62267,7 +62267,7 @@
       "kind": "public Git repository",
       "state": "current",
       "url": "https://github.com/ElectIndex/26_us_forecast_data",
-      "last_success": "2026-12-11T05:51:41.154724Z",
+      "last_success": "2026-12-12T05:51:41.677320Z",
       "note": "Pinned by commit before each model run."
     },
     {
@@ -62300,7 +62300,7 @@
       "kind": "third-party forecast",
       "state": "current",
       "url": "https://insideelections.com/ratings/house/",
-      "last_success": "2026-12-11T05:51:47.510352Z",
+      "last_success": "2026-12-12T05:51:49.581269Z",
       "last_observation": "2026-12-09",
       "note": "470 native race ratings via public API; no model effect."
     },
@@ -62334,7 +62334,7 @@
       "kind": "campaign finance",
       "state": "current",
       "url": "https://www.fec.gov/data/",
-      "last_success": "2026-12-11T05:51:49.797220Z",
+      "last_success": "2026-12-12T05:51:51.687855Z",
       "last_observation": "2026-12-31",
       "note": "Official bulk adapter; 860 candidate summaries matched to production candidates."
     },
@@ -62343,7 +62343,7 @@
       "label": "Campaign signals",
       "kind": "structured election intelligence",
       "state": "current",
-      "last_success": "2026-12-11T05:51:47.510352Z",
+      "last_success": "2026-12-12T05:51:49.581269Z",
       "last_observation": "2026-12-09",
       "note": "120 structured records. Poll inputs are labelled; qualitative/external/FEC context defaults to model effect NONE."
     },
@@ -62636,8 +62636,8 @@
         "party": "D",
         "fec_candidate_id": "H6AZ06099",
         "fec_name": "MENDOZA, JOANNA",
-        "receipts": 12049211.1,
-        "disbursements": 11973062.47,
+        "receipts": 12049264.37,
+        "disbursements": 11973115.74,
         "cash_on_hand": 76148.63,
         "debts_owed_by": 387879.77,
         "coverage_through": "2026-11-23",
@@ -63896,11 +63896,11 @@
         "party": "D",
         "fec_candidate_id": "S6MT00253",
         "fec_name": "BANKHEAD, ALANI INES",
-        "receipts": 190564.71,
-        "disbursements": 167744.91,
-        "cash_on_hand": 22819.8,
+        "receipts": 217295.29,
+        "disbursements": 209837.11,
+        "cash_on_hand": 7458.18,
         "debts_owed_by": 0.0,
-        "coverage_through": "2026-10-14",
+        "coverage_through": "2026-11-23",
         "source": "https://www.fec.gov/data/candidate/S6MT00253/?cycle=2026&election_full=true",
         "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
       },
@@ -66106,6 +66106,20 @@
       "confidence": "source-recorded"
     },
     {
+      "id": "fec-S6MT00253-2026-11-23",
+      "date": "2026-11-23",
+      "category": "FUNDRAISING",
+      "race_code": "MT-SEN",
+      "geography": "MT-SEN",
+      "description": "FEC summary through 2026-11-23 records $217k receipts, $210k spending and $7k cash on hand for Alani Bankhead.",
+      "source_name": "Federal Election Commission",
+      "source": "https://www.fec.gov/data/candidate/S6MT00253/?cycle=2026&election_full=true",
+      "provenance": "Official FEC current-campaign summary",
+      "model_effect": "NONE",
+      "importance": "high",
+      "confidence": "source-recorded"
+    },
+    {
       "id": "fec-S6MT00295-2026-11-23",
       "date": "2026-11-23",
       "category": "FUNDRAISING",
@@ -66982,20 +66996,6 @@
       "description": "FEC summary through 2026-11-23 records $10.6m receipts, $10.4m spending and $193k cash on hand for Manny Rutinel.",
       "source_name": "Federal Election Commission",
       "source": "https://www.fec.gov/data/candidate/H6CO08013/?cycle=2026&election_full=true",
-      "provenance": "Official FEC current-campaign summary",
-      "model_effect": "NONE",
-      "importance": "normal",
-      "confidence": "source-recorded"
-    },
-    {
-      "id": "fec-H4CO08034-2026-11-23",
-      "date": "2026-11-23",
-      "category": "FUNDRAISING",
-      "race_code": "CO-08",
-      "geography": "CO-08",
-      "description": "FEC summary through 2026-11-23 records $7.8m receipts, $7.6m spending and $266k cash on hand for Gabe Evans.",
-      "source_name": "Federal Election Commission",
-      "source": "https://www.fec.gov/data/candidate/H4CO08034/?cycle=2026&election_full=true",
       "provenance": "Official FEC current-campaign summary",
       "model_effect": "NONE",
       "importance": "normal",
@@ -77848,7 +77848,7 @@
       "gcb_polls.csv",
       "race_polls.csv"
     ],
-    "retrieved_at": "2026-12-11T05:51:41.154724Z",
+    "retrieved_at": "2026-12-12T05:51:41.677320Z",
     "note": "MIDTERM SIGNALS consumes factual/curated election inputs from the upstream repository, not its forecast probabilities. Numerical transformations and simulations are performed here."
   },
   "limitations": [
@@ -77867,12 +77867,25 @@
     "senate_expected_dem_seats": 0.0,
     "generic_ballot_d_minus_r": 0.0,
     "changed_inputs": [],
-    "previous_generated_at": "2026-12-10T02:59:14.464356Z"
+    "previous_generated_at": "2026-12-11T05:51:41.154724Z"
   },
   "briefing": {
     "thirty_second_read": "MIDTERM SIGNALS gives Democrats a 96% probability of House control and a 82% probability of Senate control. The current weighted generic congressional ballot is D+8.4. The House 80% Democratic-seat interval is 222–257; the Senate interval is 50–55."
   },
   "history_summaries": [
+    {
+      "file": "2026-12-12T055141Z.json",
+      "generated_at": "2026-12-12T05:51:41.677320Z",
+      "house": 0.9568,
+      "senate": 0.815,
+      "house_seats": 239.2,
+      "senate_seats": 52.3,
+      "generic_ballot_d_minus_r": 8.4,
+      "model": "MIDTERM SIGNALS baseline-v1.0",
+      "upstream_commit": "24db84ab8ef5dcf68f3e3994a29ded9dccc7840c",
+      "input_sha256": "b696421b6525cb2d13b88842f8b00b5b06787baa9d53bf42e85ea59f8cd34420",
+      "changed_inputs": []
+    },
     {
       "file": "2026-12-11T055141Z.json",
       "generated_at": "2026-12-11T05:51:41.154724Z",

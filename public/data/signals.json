@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T05:51:47.510352Z",
+  "generated_at": "2026-12-12T05:51:49.581269Z",
   "signals": [
     {
       "id": "rating-inside-LA-06-2026-12-09-Likely Republican",
@@ -778,6 +778,20 @@
       "description": "FEC summary through 2026-11-23 records $5.0m receipts, $5.2m spending and $271k cash on hand for Cindy Hyde-Smith.",
       "source_name": "Federal Election Commission",
       "source": "https://www.fec.gov/data/candidate/S8MS00261/?cycle=2026&election_full=true",
+      "provenance": "Official FEC current-campaign summary",
+      "model_effect": "NONE",
+      "importance": "high",
+      "confidence": "source-recorded"
+    },
+    {
+      "id": "fec-S6MT00253-2026-11-23",
+      "date": "2026-11-23",
+      "category": "FUNDRAISING",
+      "race_code": "MT-SEN",
+      "geography": "MT-SEN",
+      "description": "FEC summary through 2026-11-23 records $217k receipts, $210k spending and $7k cash on hand for Alani Bankhead.",
+      "source_name": "Federal Election Commission",
+      "source": "https://www.fec.gov/data/candidate/S6MT00253/?cycle=2026&election_full=true",
       "provenance": "Official FEC current-campaign summary",
       "model_effect": "NONE",
       "importance": "high",
@@ -1660,20 +1674,6 @@
       "description": "FEC summary through 2026-11-23 records $10.6m receipts, $10.4m spending and $193k cash on hand for Manny Rutinel.",
       "source_name": "Federal Election Commission",
       "source": "https://www.fec.gov/data/candidate/H6CO08013/?cycle=2026&election_full=true",
-      "provenance": "Official FEC current-campaign summary",
-      "model_effect": "NONE",
-      "importance": "normal",
-      "confidence": "source-recorded"
-    },
-    {
-      "id": "fec-H4CO08034-2026-11-23",
-      "date": "2026-11-23",
-      "category": "FUNDRAISING",
-      "race_code": "CO-08",
-      "geography": "CO-08",
-      "description": "FEC summary through 2026-11-23 records $7.8m receipts, $7.6m spending and $266k cash on hand for Gabe Evans.",
-      "source_name": "Federal Election Commission",
-      "source": "https://www.fec.gov/data/candidate/H4CO08034/?cycle=2026&election_full=true",
       "provenance": "Official FEC current-campaign summary",
       "model_effect": "NONE",
       "importance": "normal",
