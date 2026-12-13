@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T05:51:49.581269Z",
+  "generated_at": "2026-12-13T04:24:15.125994Z",
   "signals": [
     {
       "id": "rating-inside-LA-06-2026-12-09-Likely Republican",
@@ -1643,7 +1643,7 @@
       "category": "FUNDRAISING",
       "race_code": "AZ-06",
       "geography": "AZ-06",
-      "description": "FEC summary through 2026-11-23 records $12.0m receipts, $12.0m spending and $76k cash on hand for JoAnna Mendoza.",
+      "description": "FEC summary through 2026-11-23 records $12.0m receipts, $12.0m spending and $75k cash on hand for JoAnna Mendoza.",
       "source_name": "Federal Election Commission",
       "source": "https://www.fec.gov/data/candidate/H6AZ06099/?cycle=2026&election_full=true",
       "provenance": "Official FEC current-campaign summary",

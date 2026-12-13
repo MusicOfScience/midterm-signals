@@ -2,8 +2,8 @@
   "schema_version": "1.0.0",
   "model": "MIDTERM SIGNALS baseline-v1.0",
   "production_forecast": "published",
-  "generated_at": "2026-12-12T05:51:41.677320Z",
-  "data_refreshed_at": "2026-12-12T05:51:41.677320Z",
+  "generated_at": "2026-12-13T04:24:07.221849Z",
+  "data_refreshed_at": "2026-12-13T04:24:07.221849Z",
   "election_date": "2026-11-03",
   "days_to_election": 0,
   "summary": {
@@ -23858,11 +23858,11 @@
             "party": "D",
             "fec_candidate_id": "H6AL05228",
             "fec_name": "PUSCZEK, AMANDA NOELLE",
-            "receipts": 22283.07,
-            "disbursements": 19340.31,
-            "cash_on_hand": 2371.34,
-            "debts_owed_by": 12000.0,
-            "coverage_through": "2026-10-14",
+            "receipts": 24381.25,
+            "disbursements": 20579.48,
+            "cash_on_hand": 3230.35,
+            "debts_owed_by": 6000.0,
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H6AL05228/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           },
@@ -23881,7 +23881,7 @@
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": true
+        "coverage_mismatch": false
       },
       "change": {
         "dem_probability": 0.0,
@@ -25007,8 +25007,8 @@
             "fec_candidate_id": "H6AZ06099",
             "fec_name": "MENDOZA, JOANNA",
             "receipts": 12049264.37,
-            "disbursements": 11973115.74,
-            "cash_on_hand": 76148.63,
+            "disbursements": 11974365.74,
+            "cash_on_hand": 74898.63,
             "debts_owed_by": 387879.77,
             "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H6AZ06099/?cycle=2026&election_full=true",
@@ -42199,7 +42199,7 @@
             "fec_candidate_id": "H6MN07312",
             "fec_name": "OSBERG, ERIK",
             "receipts": 627978.73,
-            "disbursements": 574351.07,
+            "disbursements": 588567.52,
             "cash_on_hand": 54503.52,
             "debts_owed_by": 8961.6,
             "coverage_through": "2026-11-23",
@@ -43239,16 +43239,16 @@
             "party": "R",
             "fec_candidate_id": "H2MS02203",
             "fec_name": "ELLER, RON",
-            "receipts": 70824.97,
-            "disbursements": 65445.19,
-            "cash_on_hand": 42108.88,
+            "receipts": 76009.97,
+            "disbursements": 101269.95,
+            "cash_on_hand": 11469.12,
             "debts_owed_by": 2500.0,
-            "coverage_through": "2026-10-14",
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H2MS02203/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": true
+        "coverage_mismatch": false
       },
       "change": {
         "dem_probability": 0.0,
@@ -62267,7 +62267,7 @@
       "kind": "public Git repository",
       "state": "current",
       "url": "https://github.com/ElectIndex/26_us_forecast_data",
-      "last_success": "2026-12-12T05:51:41.677320Z",
+      "last_success": "2026-12-13T04:24:07.221849Z",
       "note": "Pinned by commit before each model run."
     },
     {
@@ -62300,7 +62300,7 @@
       "kind": "third-party forecast",
       "state": "current",
       "url": "https://insideelections.com/ratings/house/",
-      "last_success": "2026-12-12T05:51:49.581269Z",
+      "last_success": "2026-12-13T04:24:15.125994Z",
       "last_observation": "2026-12-09",
       "note": "470 native race ratings via public API; no model effect."
     },
@@ -62334,7 +62334,7 @@
       "kind": "campaign finance",
       "state": "current",
       "url": "https://www.fec.gov/data/",
-      "last_success": "2026-12-12T05:51:51.687855Z",
+      "last_success": "2026-12-13T04:24:17.303918Z",
       "last_observation": "2026-12-31",
       "note": "Official bulk adapter; 860 candidate summaries matched to production candidates."
     },
@@ -62343,7 +62343,7 @@
       "label": "Campaign signals",
       "kind": "structured election intelligence",
       "state": "current",
-      "last_success": "2026-12-12T05:51:49.581269Z",
+      "last_success": "2026-12-13T04:24:15.125994Z",
       "last_observation": "2026-12-09",
       "note": "120 structured records. Poll inputs are labelled; qualitative/external/FEC context defaults to model effect NONE."
     },
@@ -62637,8 +62637,8 @@
         "fec_candidate_id": "H6AZ06099",
         "fec_name": "MENDOZA, JOANNA",
         "receipts": 12049264.37,
-        "disbursements": 11973115.74,
-        "cash_on_hand": 76148.63,
+        "disbursements": 11974365.74,
+        "cash_on_hand": 74898.63,
         "debts_owed_by": 387879.77,
         "coverage_through": "2026-11-23",
         "source": "https://www.fec.gov/data/candidate/H6AZ06099/?cycle=2026&election_full=true",
@@ -66965,7 +66965,7 @@
       "category": "FUNDRAISING",
       "race_code": "AZ-06",
       "geography": "AZ-06",
-      "description": "FEC summary through 2026-11-23 records $12.0m receipts, $12.0m spending and $76k cash on hand for JoAnna Mendoza.",
+      "description": "FEC summary through 2026-11-23 records $12.0m receipts, $12.0m spending and $75k cash on hand for JoAnna Mendoza.",
       "source_name": "Federal Election Commission",
       "source": "https://www.fec.gov/data/candidate/H6AZ06099/?cycle=2026&election_full=true",
       "provenance": "Official FEC current-campaign summary",
@@ -77848,7 +77848,7 @@
       "gcb_polls.csv",
       "race_polls.csv"
     ],
-    "retrieved_at": "2026-12-12T05:51:41.677320Z",
+    "retrieved_at": "2026-12-13T04:24:07.221849Z",
     "note": "MIDTERM SIGNALS consumes factual/curated election inputs from the upstream repository, not its forecast probabilities. Numerical transformations and simulations are performed here."
   },
   "limitations": [
@@ -77867,12 +77867,25 @@
     "senate_expected_dem_seats": 0.0,
     "generic_ballot_d_minus_r": 0.0,
     "changed_inputs": [],
-    "previous_generated_at": "2026-12-11T05:51:41.154724Z"
+    "previous_generated_at": "2026-12-12T05:51:41.677320Z"
   },
   "briefing": {
     "thirty_second_read": "MIDTERM SIGNALS gives Democrats a 96% probability of House control and a 82% probability of Senate control. The current weighted generic congressional ballot is D+8.4. The House 80% Democratic-seat interval is 222–257; the Senate interval is 50–55."
   },
   "history_summaries": [
+    {
+      "file": "2026-12-13T042407Z.json",
+      "generated_at": "2026-12-13T04:24:07.221849Z",
+      "house": 0.9568,
+      "senate": 0.815,
+      "house_seats": 239.2,
+      "senate_seats": 52.3,
+      "generic_ballot_d_minus_r": 8.4,
+      "model": "MIDTERM SIGNALS baseline-v1.0",
+      "upstream_commit": "24db84ab8ef5dcf68f3e3994a29ded9dccc7840c",
+      "input_sha256": "b696421b6525cb2d13b88842f8b00b5b06787baa9d53bf42e85ea59f8cd34420",
+      "changed_inputs": []
+    },
     {
       "file": "2026-12-12T055141Z.json",
       "generated_at": "2026-12-12T05:51:41.677320Z",
