@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T05:56:20.122475Z",
+  "generated_at": "2026-12-16T21:03:01.096413Z",
   "signals": [
     {
       "id": "rating-inside-LA-06-2026-12-09-Likely Republican",
@@ -369,7 +369,7 @@
       "category": "FUNDRAISING",
       "race_code": "GA-SEN",
       "geography": "GA-SEN",
-      "description": "FEC summary through 2026-11-23 records $11.7m receipts, $12.0m spending and $303k cash on hand for Mike Collins.",
+      "description": "FEC summary through 2026-11-23 records $11.7m receipts, $12.0m spending and $302k cash on hand for Mike Collins.",
       "source_name": "Federal Election Commission",
       "source": "https://www.fec.gov/data/candidate/S6GA00390/?cycle=2026&election_full=true",
       "provenance": "Official FEC current-campaign summary",

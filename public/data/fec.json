@@ -4,7 +4,7 @@
   "mode": "official bulk data",
   "url": "https://www.fec.gov/data/",
   "bulk_url": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip",
-  "last_success": "2026-12-16T05:56:22.527046Z",
+  "last_success": "2026-12-16T21:03:03.209274Z",
   "latest_coverage": "2026-12-31",
   "matched_candidates": 860,
   "note": "Official FEC current-campaign summaries. Reporting periods travel with every dollar figure; unmatched candidates remain missing rather than guessed.",
@@ -198,8 +198,8 @@
       "fec_candidate_id": "S6GA00390",
       "fec_name": "COLLINS, MICHAEL A JR",
       "receipts": 11673453.67,
-      "disbursements": 11970090.95,
-      "cash_on_hand": 303051.64,
+      "disbursements": 11971177.95,
+      "cash_on_hand": 301964.64,
       "debts_owed_by": 286941.43,
       "coverage_through": "2026-11-23",
       "source": "https://www.fec.gov/data/candidate/S6GA00390/?cycle=2026&election_full=true",
@@ -7716,10 +7716,10 @@
       "fec_candidate_id": "H6NM03083",
       "fec_name": "ZAMORA, MARTIN R",
       "receipts": 612989.13,
-      "disbursements": 610745.13,
-      "cash_on_hand": 2244.0,
+      "disbursements": 613029.43,
+      "cash_on_hand": 0.0,
       "debts_owed_by": 0.0,
-      "coverage_through": "2026-11-23",
+      "coverage_through": "2026-12-31",
       "source": "https://www.fec.gov/data/candidate/H6NM03083/?cycle=2026&election_full=true",
       "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
     },
@@ -12027,11 +12027,11 @@
       "party": "D",
       "fec_candidate_id": "H6WY01173",
       "fec_name": "KINNEY, LISA",
-      "receipts": 119843.85,
-      "disbursements": 119454.08,
-      "cash_on_hand": 389.77,
-      "debts_owed_by": 11269.53,
-      "coverage_through": "2026-11-23",
+      "receipts": 119873.8,
+      "disbursements": 120320.03,
+      "cash_on_hand": -446.23,
+      "debts_owed_by": 0.0,
+      "coverage_through": "2026-12-15",
       "source": "https://www.fec.gov/data/candidate/H6WY01173/?cycle=2026&election_full=true",
       "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
     },
@@ -12050,6 +12050,6 @@
       "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
     }
   ],
-  "generated_at": "2026-12-16T05:56:20.122475Z",
+  "generated_at": "2026-12-16T21:03:01.096413Z",
   "model_effect": "NONE"
 }

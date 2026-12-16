@@ -2,8 +2,8 @@
   "schema_version": "1.0.0",
   "model": "MIDTERM SIGNALS baseline-v1.0",
   "production_forecast": "published",
-  "generated_at": "2026-12-16T05:56:09.878506Z",
-  "data_refreshed_at": "2026-12-16T05:56:09.878506Z",
+  "generated_at": "2026-12-16T21:02:51.563589Z",
+  "data_refreshed_at": "2026-12-16T21:02:51.563589Z",
   "election_date": "2026-11-03",
   "days_to_election": 0,
   "summary": {
@@ -14659,8 +14659,8 @@
             "fec_candidate_id": "S6GA00390",
             "fec_name": "COLLINS, MICHAEL A JR",
             "receipts": 11673453.67,
-            "disbursements": 11970090.95,
-            "cash_on_hand": 303051.64,
+            "disbursements": 11971177.95,
+            "cash_on_hand": 301964.64,
             "debts_owed_by": 286941.43,
             "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/S6GA00390/?cycle=2026&election_full=true",
@@ -47095,15 +47095,15 @@
             "fec_candidate_id": "H6NM03083",
             "fec_name": "ZAMORA, MARTIN R",
             "receipts": 612989.13,
-            "disbursements": 610745.13,
-            "cash_on_hand": 2244.0,
+            "disbursements": 613029.43,
+            "cash_on_hand": 0.0,
             "debts_owed_by": 0.0,
-            "coverage_through": "2026-11-23",
+            "coverage_through": "2026-12-31",
             "source": "https://www.fec.gov/data/candidate/H6NM03083/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": false
+        "coverage_mismatch": true
       },
       "change": {
         "dem_probability": 0.0,
@@ -62229,11 +62229,11 @@
             "party": "D",
             "fec_candidate_id": "H6WY01173",
             "fec_name": "KINNEY, LISA",
-            "receipts": 119843.85,
-            "disbursements": 119454.08,
-            "cash_on_hand": 389.77,
-            "debts_owed_by": 11269.53,
-            "coverage_through": "2026-11-23",
+            "receipts": 119873.8,
+            "disbursements": 120320.03,
+            "cash_on_hand": -446.23,
+            "debts_owed_by": 0.0,
+            "coverage_through": "2026-12-15",
             "source": "https://www.fec.gov/data/candidate/H6WY01173/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           },
@@ -62252,7 +62252,7 @@
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": false
+        "coverage_mismatch": true
       },
       "change": {
         "dem_probability": 0.0,
@@ -62267,7 +62267,7 @@
       "kind": "public Git repository",
       "state": "current",
       "url": "https://github.com/ElectIndex/26_us_forecast_data",
-      "last_success": "2026-12-16T05:56:09.878506Z",
+      "last_success": "2026-12-16T21:02:51.563589Z",
       "note": "Pinned by commit before each model run."
     },
     {
@@ -62300,7 +62300,7 @@
       "kind": "third-party forecast",
       "state": "current",
       "url": "https://insideelections.com/ratings/house/",
-      "last_success": "2026-12-16T05:56:20.122475Z",
+      "last_success": "2026-12-16T21:03:01.096413Z",
       "last_observation": "2026-12-09",
       "note": "470 native race ratings via public API; no model effect."
     },
@@ -62334,7 +62334,7 @@
       "kind": "campaign finance",
       "state": "current",
       "url": "https://www.fec.gov/data/",
-      "last_success": "2026-12-16T05:56:22.527046Z",
+      "last_success": "2026-12-16T21:03:03.209274Z",
       "last_observation": "2026-12-31",
       "note": "Official bulk adapter; 860 candidate summaries matched to production candidates."
     },
@@ -62343,7 +62343,7 @@
       "label": "Campaign signals",
       "kind": "structured election intelligence",
       "state": "current",
-      "last_success": "2026-12-16T05:56:20.122475Z",
+      "last_success": "2026-12-16T21:03:01.096413Z",
       "last_observation": "2026-12-09",
       "note": "120 structured records. Poll inputs are labelled; qualitative/external/FEC context defaults to model effect NONE."
     },
@@ -63295,8 +63295,8 @@
         "fec_candidate_id": "S6GA00390",
         "fec_name": "COLLINS, MICHAEL A JR",
         "receipts": 11673453.67,
-        "disbursements": 11970090.95,
-        "cash_on_hand": 303051.64,
+        "disbursements": 11971177.95,
+        "cash_on_hand": 301964.64,
         "debts_owed_by": 286941.43,
         "coverage_through": "2026-11-23",
         "source": "https://www.fec.gov/data/candidate/S6GA00390/?cycle=2026&election_full=true",
@@ -65691,7 +65691,7 @@
       "category": "FUNDRAISING",
       "race_code": "GA-SEN",
       "geography": "GA-SEN",
-      "description": "FEC summary through 2026-11-23 records $11.7m receipts, $12.0m spending and $303k cash on hand for Mike Collins.",
+      "description": "FEC summary through 2026-11-23 records $11.7m receipts, $12.0m spending and $302k cash on hand for Mike Collins.",
       "source_name": "Federal Election Commission",
       "source": "https://www.fec.gov/data/candidate/S6GA00390/?cycle=2026&election_full=true",
       "provenance": "Official FEC current-campaign summary",
@@ -77848,7 +77848,7 @@
       "gcb_polls.csv",
       "race_polls.csv"
     ],
-    "retrieved_at": "2026-12-16T05:56:09.878506Z",
+    "retrieved_at": "2026-12-16T21:02:51.563589Z",
     "note": "MIDTERM SIGNALS consumes factual/curated election inputs from the upstream repository, not its forecast probabilities. Numerical transformations and simulations are performed here."
   },
   "limitations": [
@@ -77867,12 +77867,25 @@
     "senate_expected_dem_seats": 0.0,
     "generic_ballot_d_minus_r": 0.0,
     "changed_inputs": [],
-    "previous_generated_at": "2026-12-15T10:03:54.253204Z"
+    "previous_generated_at": "2026-12-16T05:56:09.878506Z"
   },
   "briefing": {
     "thirty_second_read": "MIDTERM SIGNALS gives Democrats a 96% probability of House control and a 82% probability of Senate control. The current weighted generic congressional ballot is D+8.4. The House 80% Democratic-seat interval is 222–257; the Senate interval is 50–55."
   },
   "history_summaries": [
+    {
+      "file": "2026-12-16T210251Z.json",
+      "generated_at": "2026-12-16T21:02:51.563589Z",
+      "house": 0.9568,
+      "senate": 0.815,
+      "house_seats": 239.2,
+      "senate_seats": 52.3,
+      "generic_ballot_d_minus_r": 8.4,
+      "model": "MIDTERM SIGNALS baseline-v1.0",
+      "upstream_commit": "24db84ab8ef5dcf68f3e3994a29ded9dccc7840c",
+      "input_sha256": "b696421b6525cb2d13b88842f8b00b5b06787baa9d53bf42e85ea59f8cd34420",
+      "changed_inputs": []
+    },
     {
       "file": "2026-12-16T055609Z.json",
       "generated_at": "2026-12-16T05:56:09.878506Z",
