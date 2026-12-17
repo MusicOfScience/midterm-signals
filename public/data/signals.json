@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T05:50:11.492618Z",
+  "generated_at": "2026-12-17T17:55:06.609503Z",
   "signals": [
     {
       "id": "rating-inside-LA-06-2026-12-09-Likely Republican",
@@ -201,7 +201,7 @@
       "category": "FUNDRAISING",
       "race_code": "CO-03",
       "geography": "CO-03",
-      "description": "FEC summary through 2026-11-23 records $4.5m receipts, $4.4m spending and $113k cash on hand for Jeff Hurd.",
+      "description": "FEC summary through 2026-11-23 records $4.5m receipts, $4.4m spending and $110k cash on hand for Jeff Hurd.",
       "source_name": "Federal Election Commission",
       "source": "https://www.fec.gov/data/candidate/H4CO03357/?cycle=2026&election_full=true",
       "provenance": "Official FEC current-campaign summary",
