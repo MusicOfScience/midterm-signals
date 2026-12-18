@@ -1,26 +1,22 @@
 {
-  "generated_at": "2026-12-17T17:55:06.609503Z",
+  "generated_at": "2026-12-18T05:20:32.127410Z",
   "inside_elections": {
     "name": "Inside Elections",
     "id": "inside_elections",
-    "state": "current",
-    "mode": "public API",
+    "state": "stale",
+    "mode": "last-known-good public API",
     "url": "https://insideelections.com/ratings/house/",
-    "api_urls": [
-      "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
-      "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_senate_year=2026_district=all_clean.json"
-    ],
     "last_updated": "2026-12-09",
     "ratings_count": 470,
-    "chambers": [
-      "house",
-      "senate"
+    "note": "Live public API retrieval failed; retaining the last-known-good ratings snapshot without affecting MIDTERM SIGNALS probabilities.",
+    "errors": [
+      "house: HTTPError",
+      "senate: HTTPError"
     ],
-    "note": "Native public ratings imported from the API links exposed on Inside Elections ratings pages; ratings remain external and never alter MIDTERM SIGNALS probabilities.",
     "race_ratings": {
       "LA-06": {
         "rating": "Likely Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-12-09",
@@ -32,7 +28,7 @@
       },
       "LA-05": {
         "rating": "Likely Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-12-09",
@@ -44,7 +40,7 @@
       },
       "CA-45": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-29",
@@ -56,7 +52,7 @@
       },
       "VA-07": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-29",
@@ -68,7 +64,7 @@
       },
       "NH-02": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-29",
@@ -80,7 +76,7 @@
       },
       "CA-06": {
         "rating": "Likely Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-29",
@@ -92,7 +88,7 @@
       },
       "OH-01": {
         "rating": "Lean Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-29",
@@ -104,7 +100,7 @@
       },
       "TX-28": {
         "rating": "Lean Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-29",
@@ -116,7 +112,7 @@
       },
       "AZ-06": {
         "rating": "Tilt Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-29",
@@ -128,7 +124,7 @@
       },
       "CO-08": {
         "rating": "Tilt Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-29",
@@ -140,7 +136,7 @@
       },
       "FL-14": {
         "rating": "Tilt Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-29",
@@ -152,7 +148,7 @@
       },
       "FL-25": {
         "rating": "Tilt Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-29",
@@ -164,7 +160,7 @@
       },
       "NC-01": {
         "rating": "Tilt Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-29",
@@ -176,7 +172,7 @@
       },
       "NC-11": {
         "rating": "Tilt Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-29",
@@ -188,7 +184,7 @@
       },
       "OH-07": {
         "rating": "Tilt Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-29",
@@ -200,7 +196,7 @@
       },
       "OH-09": {
         "rating": "Tilt Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-29",
@@ -212,7 +208,7 @@
       },
       "PA-10": {
         "rating": "Tilt Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-29",
@@ -224,7 +220,7 @@
       },
       "TX-15": {
         "rating": "Tilt Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-29",
@@ -236,7 +232,7 @@
       },
       "VA-02": {
         "rating": "Tilt Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-29",
@@ -248,7 +244,7 @@
       },
       "WI-03": {
         "rating": "Tilt Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-29",
@@ -260,7 +256,7 @@
       },
       "CO-05": {
         "rating": "Toss-up",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-29",
@@ -272,7 +268,7 @@
       },
       "FL-22": {
         "rating": "Toss-up",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-29",
@@ -284,7 +280,7 @@
       },
       "MT-01": {
         "rating": "Toss-up",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-29",
@@ -296,7 +292,7 @@
       },
       "KY-06": {
         "rating": "Toss-up",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-29",
@@ -308,7 +304,7 @@
       },
       "MI-04": {
         "rating": "Toss-up",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-29",
@@ -320,7 +316,7 @@
       },
       "VA-01": {
         "rating": "Tilt Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-29",
@@ -332,7 +328,7 @@
       },
       "TX-35": {
         "rating": "Toss-up",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-29",
@@ -344,7 +340,7 @@
       },
       "SC-01": {
         "rating": "Tilt Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-29",
@@ -356,7 +352,7 @@
       },
       "PA-01": {
         "rating": "Toss-up",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-29",
@@ -368,7 +364,7 @@
       },
       "NV-02": {
         "rating": "Tilt Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-29",
@@ -380,7 +376,7 @@
       },
       "AL-02": {
         "rating": "Tilt Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-29",
@@ -392,7 +388,7 @@
       },
       "WI-01": {
         "rating": "Lean Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-29",
@@ -404,7 +400,7 @@
       },
       "VA-05": {
         "rating": "Lean Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-29",
@@ -416,7 +412,7 @@
       },
       "TX-09": {
         "rating": "Lean Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-29",
@@ -428,7 +424,7 @@
       },
       "OH-15": {
         "rating": "Lean Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-29",
@@ -440,7 +436,7 @@
       },
       "MN-01": {
         "rating": "Lean Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-29",
@@ -452,7 +448,7 @@
       },
       "AZ-02": {
         "rating": "Lean Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-29",
@@ -464,7 +460,7 @@
       },
       "WA-05": {
         "rating": "Likely Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-29",
@@ -476,7 +472,7 @@
       },
       "TN-09": {
         "rating": "Likely Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-29",
@@ -488,7 +484,7 @@
       },
       "OK-05": {
         "rating": "Likely Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-29",
@@ -500,7 +496,7 @@
       },
       "OH-10": {
         "rating": "Lean Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-29",
@@ -512,7 +508,7 @@
       },
       "NC-13": {
         "rating": "Likely Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-29",
@@ -524,7 +520,7 @@
       },
       "NC-09": {
         "rating": "Likely Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-29",
@@ -536,7 +532,7 @@
       },
       "NC-03": {
         "rating": "Likely Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-29",
@@ -548,7 +544,7 @@
       },
       "NJ-02": {
         "rating": "Likely Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-29",
@@ -560,7 +556,7 @@
       },
       "KS-02": {
         "rating": "Likely Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-29",
@@ -572,7 +568,7 @@
       },
       "CO-04": {
         "rating": "Likely Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-29",
@@ -584,7 +580,7 @@
       },
       "PA-07": {
         "rating": "Tilt Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-15",
@@ -596,7 +592,7 @@
       },
       "WY-01": {
         "rating": "Likely Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-15",
@@ -608,7 +604,7 @@
       },
       "PA-08": {
         "rating": "Tilt Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-15",
@@ -620,7 +616,7 @@
       },
       "NY-21": {
         "rating": "Lean Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-15",
@@ -632,7 +628,7 @@
       },
       "NY-19": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-15",
@@ -644,7 +640,7 @@
       },
       "NJ-09": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-15",
@@ -656,7 +652,7 @@
       },
       "NE-02": {
         "rating": "Lean Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-15",
@@ -668,7 +664,7 @@
       },
       "NE-01": {
         "rating": "Likely Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-15",
@@ -680,7 +676,7 @@
       },
       "ME-02": {
         "rating": "Lean Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-15",
@@ -692,7 +688,7 @@
       },
       "IN-05": {
         "rating": "Likely Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-15",
@@ -704,7 +700,7 @@
       },
       "IA-02": {
         "rating": "Toss-up",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-15",
@@ -716,7 +712,7 @@
       },
       "AR-02": {
         "rating": "Likely Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-15",
@@ -728,7 +724,7 @@
       },
       "AZ-01": {
         "rating": "Tilt Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-15",
@@ -740,7 +736,7 @@
       },
       "IA-03": {
         "rating": "Tilt Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-01",
@@ -752,7 +748,7 @@
       },
       "IA-01": {
         "rating": "Tilt Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-01",
@@ -764,7 +760,7 @@
       },
       "FL-13": {
         "rating": "Lean Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-01",
@@ -776,7 +772,7 @@
       },
       "CA-22": {
         "rating": "Toss-up",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-10-01",
@@ -788,7 +784,7 @@
       },
       "FL-16": {
         "rating": "Likely Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-09-17",
@@ -800,7 +796,7 @@
       },
       "FL-27": {
         "rating": "Lean Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-09-17",
@@ -812,7 +808,7 @@
       },
       "MO-05": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-09-10",
@@ -824,7 +820,7 @@
       },
       "CA-21": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-08-20",
@@ -836,7 +832,7 @@
       },
       "MI-08": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-08-06",
@@ -848,7 +844,7 @@
       },
       "PA-17": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-06-12",
@@ -860,7 +856,7 @@
       },
       "IN-01": {
         "rating": "Likely Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-06-12",
@@ -872,7 +868,7 @@
       },
       "NJ-07": {
         "rating": "Tilt Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-06-12",
@@ -884,7 +880,7 @@
       },
       "WA-03": {
         "rating": "Toss-up",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-05-21",
@@ -896,7 +892,7 @@
       },
       "CA-01": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-05-08",
@@ -908,7 +904,7 @@
       },
       "CA-03": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-05-08",
@@ -920,7 +916,7 @@
       },
       "CA-14": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-05-08",
@@ -932,7 +928,7 @@
       },
       "CA-25": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-05-08",
@@ -944,7 +940,7 @@
       },
       "CA-26": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-05-08",
@@ -956,7 +952,7 @@
       },
       "CA-47": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-05-08",
@@ -968,7 +964,7 @@
       },
       "CA-48": {
         "rating": "Tilt Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-05-08",
@@ -980,7 +976,7 @@
       },
       "CO-03": {
         "rating": "Likely Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-05-08",
@@ -992,7 +988,7 @@
       },
       "FL-09": {
         "rating": "Likely Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-05-08",
@@ -1004,7 +1000,7 @@
       },
       "FL-11": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-05-08",
@@ -1016,7 +1012,7 @@
       },
       "FL-23": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-05-08",
@@ -1028,7 +1024,7 @@
       },
       "GA-14": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-05-08",
@@ -1040,7 +1036,7 @@
       },
       "MI-03": {
         "rating": "Likely Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-05-08",
@@ -1052,7 +1048,7 @@
       },
       "MO-06": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-05-08",
@@ -1064,7 +1060,7 @@
       },
       "OH-13": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-05-08",
@@ -1076,7 +1072,7 @@
       },
       "OK-01": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-05-08",
@@ -1088,7 +1084,7 @@
       },
       "TN-05": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-05-08",
@@ -1100,7 +1096,7 @@
       },
       "TX-02": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-05-08",
@@ -1112,7 +1108,7 @@
       },
       "TX-23": {
         "rating": "Likely Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-05-08",
@@ -1124,7 +1120,7 @@
       },
       "UT-01": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-05-08",
@@ -1136,7 +1132,7 @@
       },
       "UT-02": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-05-08",
@@ -1148,7 +1144,7 @@
       },
       "UT-03": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-05-08",
@@ -1160,7 +1156,7 @@
       },
       "UT-04": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-05-08",
@@ -1172,7 +1168,7 @@
       },
       "FL-02": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-02-05",
@@ -1184,7 +1180,7 @@
       },
       "GA-10": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-02-05",
@@ -1196,7 +1192,7 @@
       },
       "GA-11": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-02-05",
@@ -1208,7 +1204,7 @@
       },
       "MD-05": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-02-05",
@@ -1220,7 +1216,7 @@
       },
       "NJ-11": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-02-05",
@@ -1232,7 +1228,7 @@
       },
       "SC-05": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-02-05",
@@ -1244,7 +1240,7 @@
       },
       "TX-18": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-02-05",
@@ -1256,7 +1252,7 @@
       },
       "TX-38": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2026-02-05",
@@ -1268,7 +1264,7 @@
       },
       "MI-05": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1280,7 +1276,7 @@
       },
       "MI-06": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1292,7 +1288,7 @@
       },
       "MI-07": {
         "rating": "Toss-up",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1304,7 +1300,7 @@
       },
       "MI-09": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1316,7 +1312,7 @@
       },
       "MI-10": {
         "rating": "Tilt Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1328,7 +1324,7 @@
       },
       "MI-11": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1340,7 +1336,7 @@
       },
       "MI-12": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1352,7 +1348,7 @@
       },
       "MI-13": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1364,7 +1360,7 @@
       },
       "MN-02": {
         "rating": "Likely Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1376,7 +1372,7 @@
       },
       "MN-03": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1388,7 +1384,7 @@
       },
       "MN-04": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1400,7 +1396,7 @@
       },
       "MN-05": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1412,7 +1408,7 @@
       },
       "MN-06": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1424,7 +1420,7 @@
       },
       "MN-07": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1436,7 +1432,7 @@
       },
       "MN-08": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1448,7 +1444,7 @@
       },
       "MS-01": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1460,7 +1456,7 @@
       },
       "MS-02": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1472,7 +1468,7 @@
       },
       "MS-03": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1484,7 +1480,7 @@
       },
       "MS-04": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1496,7 +1492,7 @@
       },
       "MO-01": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1508,7 +1504,7 @@
       },
       "MO-02": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1520,7 +1516,7 @@
       },
       "MO-03": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1532,7 +1528,7 @@
       },
       "MO-04": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1544,7 +1540,7 @@
       },
       "MO-07": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1556,7 +1552,7 @@
       },
       "MO-08": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1568,7 +1564,7 @@
       },
       "NE-03": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1580,7 +1576,7 @@
       },
       "NV-01": {
         "rating": "Lean Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1592,7 +1588,7 @@
       },
       "NV-03": {
         "rating": "Lean Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1604,7 +1600,7 @@
       },
       "NH-01": {
         "rating": "Lean Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1616,7 +1612,7 @@
       },
       "NJ-01": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1628,7 +1624,7 @@
       },
       "NJ-03": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1640,7 +1636,7 @@
       },
       "NJ-04": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1652,7 +1648,7 @@
       },
       "NJ-05": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1664,7 +1660,7 @@
       },
       "NJ-06": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1676,7 +1672,7 @@
       },
       "NJ-08": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1688,7 +1684,7 @@
       },
       "NJ-10": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1700,7 +1696,7 @@
       },
       "NJ-12": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1712,7 +1708,7 @@
       },
       "NM-01": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1724,7 +1720,7 @@
       },
       "NM-02": {
         "rating": "Tilt Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1736,7 +1732,7 @@
       },
       "NM-03": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1748,7 +1744,7 @@
       },
       "NY-01": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1760,7 +1756,7 @@
       },
       "NY-02": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1772,7 +1768,7 @@
       },
       "NY-03": {
         "rating": "Lean Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1784,7 +1780,7 @@
       },
       "AL-01": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1796,7 +1792,7 @@
       },
       "NY-04": {
         "rating": "Tilt Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1808,7 +1804,7 @@
       },
       "NY-05": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1820,7 +1816,7 @@
       },
       "AL-03": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1832,7 +1828,7 @@
       },
       "NY-06": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1844,7 +1840,7 @@
       },
       "AL-04": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1856,7 +1852,7 @@
       },
       "NY-07": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1868,7 +1864,7 @@
       },
       "AL-05": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1880,7 +1876,7 @@
       },
       "NY-08": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1892,7 +1888,7 @@
       },
       "AL-06": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1904,7 +1900,7 @@
       },
       "NY-09": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1916,7 +1912,7 @@
       },
       "AL-07": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1928,7 +1924,7 @@
       },
       "NY-10": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1940,7 +1936,7 @@
       },
       "AK-01": {
         "rating": "Likely Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1952,7 +1948,7 @@
       },
       "NY-11": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1964,7 +1960,7 @@
       },
       "NY-12": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1976,7 +1972,7 @@
       },
       "NY-13": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -1988,7 +1984,7 @@
       },
       "AZ-03": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2000,7 +1996,7 @@
       },
       "NY-14": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2012,7 +2008,7 @@
       },
       "AZ-04": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2024,7 +2020,7 @@
       },
       "NY-15": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2036,7 +2032,7 @@
       },
       "AZ-05": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2048,7 +2044,7 @@
       },
       "NY-16": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2060,7 +2056,7 @@
       },
       "NY-17": {
         "rating": "Toss-up",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2072,7 +2068,7 @@
       },
       "AZ-07": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2084,7 +2080,7 @@
       },
       "NY-18": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2096,7 +2092,7 @@
       },
       "AZ-08": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2108,7 +2104,7 @@
       },
       "AR-01": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2120,7 +2116,7 @@
       },
       "NY-20": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2132,7 +2128,7 @@
       },
       "AR-03": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2144,7 +2140,7 @@
       },
       "NY-22": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2156,7 +2152,7 @@
       },
       "AR-04": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2168,7 +2164,7 @@
       },
       "NY-23": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2180,7 +2176,7 @@
       },
       "NY-24": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2192,7 +2188,7 @@
       },
       "CA-02": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2204,7 +2200,7 @@
       },
       "NY-25": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2216,7 +2212,7 @@
       },
       "NY-26": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2228,7 +2224,7 @@
       },
       "CA-04": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2240,7 +2236,7 @@
       },
       "CA-05": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2252,7 +2248,7 @@
       },
       "NC-02": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2264,7 +2260,7 @@
       },
       "CA-07": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2276,7 +2272,7 @@
       },
       "NC-04": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2288,7 +2284,7 @@
       },
       "CA-08": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2300,7 +2296,7 @@
       },
       "NC-05": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2312,7 +2308,7 @@
       },
       "CA-09": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2324,7 +2320,7 @@
       },
       "NC-06": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2336,7 +2332,7 @@
       },
       "CA-10": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2348,7 +2344,7 @@
       },
       "NC-07": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2360,7 +2356,7 @@
       },
       "CA-11": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2372,7 +2368,7 @@
       },
       "NC-08": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2384,7 +2380,7 @@
       },
       "CA-12": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2396,7 +2392,7 @@
       },
       "CA-13": {
         "rating": "Tilt Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2408,7 +2404,7 @@
       },
       "NC-10": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2420,7 +2416,7 @@
       },
       "CA-15": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2432,7 +2428,7 @@
       },
       "NC-12": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2444,7 +2440,7 @@
       },
       "CA-16": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2456,7 +2452,7 @@
       },
       "CA-17": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2468,7 +2464,7 @@
       },
       "ND-01": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2480,7 +2476,7 @@
       },
       "CA-18": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2492,7 +2488,7 @@
       },
       "CA-19": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2504,7 +2500,7 @@
       },
       "OH-02": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2516,7 +2512,7 @@
       },
       "CA-20": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2528,7 +2524,7 @@
       },
       "OH-03": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2540,7 +2536,7 @@
       },
       "OH-04": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2552,7 +2548,7 @@
       },
       "OH-05": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2564,7 +2560,7 @@
       },
       "CA-23": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2576,7 +2572,7 @@
       },
       "OH-06": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2588,7 +2584,7 @@
       },
       "CA-24": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2600,7 +2596,7 @@
       },
       "OH-08": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2612,7 +2608,7 @@
       },
       "CA-27": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2624,7 +2620,7 @@
       },
       "CA-28": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2636,7 +2632,7 @@
       },
       "OH-11": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2648,7 +2644,7 @@
       },
       "CA-29": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2660,7 +2656,7 @@
       },
       "OH-12": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2672,7 +2668,7 @@
       },
       "CA-30": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2684,7 +2680,7 @@
       },
       "CA-31": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2696,7 +2692,7 @@
       },
       "OH-14": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2708,7 +2704,7 @@
       },
       "CA-32": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2720,7 +2716,7 @@
       },
       "CA-33": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2732,7 +2728,7 @@
       },
       "CA-34": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2744,7 +2740,7 @@
       },
       "OK-02": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2756,7 +2752,7 @@
       },
       "CA-35": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2768,7 +2764,7 @@
       },
       "OK-03": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2780,7 +2776,7 @@
       },
       "CA-36": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2792,7 +2788,7 @@
       },
       "OK-04": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2804,7 +2800,7 @@
       },
       "CA-37": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2816,7 +2812,7 @@
       },
       "OR-01": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2828,7 +2824,7 @@
       },
       "CA-38": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2840,7 +2836,7 @@
       },
       "OR-02": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2852,7 +2848,7 @@
       },
       "CA-39": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2864,7 +2860,7 @@
       },
       "OR-03": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2876,7 +2872,7 @@
       },
       "CA-40": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2888,7 +2884,7 @@
       },
       "OR-04": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2900,7 +2896,7 @@
       },
       "OR-05": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2912,7 +2908,7 @@
       },
       "CA-41": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2924,7 +2920,7 @@
       },
       "CA-42": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2936,7 +2932,7 @@
       },
       "PA-02": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2948,7 +2944,7 @@
       },
       "CA-43": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2960,7 +2956,7 @@
       },
       "PA-03": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2972,7 +2968,7 @@
       },
       "CA-44": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2984,7 +2980,7 @@
       },
       "PA-04": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -2996,7 +2992,7 @@
       },
       "PA-05": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3008,7 +3004,7 @@
       },
       "CA-46": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3020,7 +3016,7 @@
       },
       "PA-06": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3032,7 +3028,7 @@
       },
       "CA-49": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3044,7 +3040,7 @@
       },
       "PA-09": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3056,7 +3052,7 @@
       },
       "CA-50": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3068,7 +3064,7 @@
       },
       "CA-51": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3080,7 +3076,7 @@
       },
       "PA-11": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3092,7 +3088,7 @@
       },
       "CA-52": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3104,7 +3100,7 @@
       },
       "PA-12": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3116,7 +3112,7 @@
       },
       "CO-01": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3128,7 +3124,7 @@
       },
       "PA-13": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3140,7 +3136,7 @@
       },
       "CO-02": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3152,7 +3148,7 @@
       },
       "PA-14": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3164,7 +3160,7 @@
       },
       "PA-15": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3176,7 +3172,7 @@
       },
       "PA-16": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3188,7 +3184,7 @@
       },
       "CO-06": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3200,7 +3196,7 @@
       },
       "RI-01": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3212,7 +3208,7 @@
       },
       "CO-07": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3224,7 +3220,7 @@
       },
       "RI-02": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3236,7 +3232,7 @@
       },
       "CT-01": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3248,7 +3244,7 @@
       },
       "CT-02": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3260,7 +3256,7 @@
       },
       "SC-02": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3272,7 +3268,7 @@
       },
       "CT-03": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3284,7 +3280,7 @@
       },
       "SC-03": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3296,7 +3292,7 @@
       },
       "CT-04": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3308,7 +3304,7 @@
       },
       "SC-04": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3320,7 +3316,7 @@
       },
       "CT-05": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3332,7 +3328,7 @@
       },
       "DE-01": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3344,7 +3340,7 @@
       },
       "SC-06": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3356,7 +3352,7 @@
       },
       "FL-01": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3368,7 +3364,7 @@
       },
       "SD-01": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3380,7 +3376,7 @@
       },
       "TN-01": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3392,7 +3388,7 @@
       },
       "FL-03": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3404,7 +3400,7 @@
       },
       "TN-02": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3416,7 +3412,7 @@
       },
       "FL-04": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3428,7 +3424,7 @@
       },
       "TN-03": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3440,7 +3436,7 @@
       },
       "FL-05": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3452,7 +3448,7 @@
       },
       "TN-04": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3464,7 +3460,7 @@
       },
       "FL-06": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3476,7 +3472,7 @@
       },
       "FL-07": {
         "rating": "Likely Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3488,7 +3484,7 @@
       },
       "TN-06": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3500,7 +3496,7 @@
       },
       "FL-08": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3512,7 +3508,7 @@
       },
       "TN-07": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3524,7 +3520,7 @@
       },
       "FL-10": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3536,7 +3532,7 @@
       },
       "TN-08": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3548,7 +3544,7 @@
       },
       "FL-12": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3560,7 +3556,7 @@
       },
       "TX-01": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3572,7 +3568,7 @@
       },
       "TX-03": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3584,7 +3580,7 @@
       },
       "FL-15": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3596,7 +3592,7 @@
       },
       "TX-04": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3608,7 +3604,7 @@
       },
       "TX-05": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3620,7 +3616,7 @@
       },
       "FL-17": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3632,7 +3628,7 @@
       },
       "TX-06": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3644,7 +3640,7 @@
       },
       "FL-18": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3656,7 +3652,7 @@
       },
       "TX-07": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3668,7 +3664,7 @@
       },
       "FL-19": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3680,7 +3676,7 @@
       },
       "TX-08": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3692,7 +3688,7 @@
       },
       "FL-20": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3704,7 +3700,7 @@
       },
       "FL-21": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3716,7 +3712,7 @@
       },
       "TX-10": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3728,7 +3724,7 @@
       },
       "TX-11": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3740,7 +3736,7 @@
       },
       "TX-12": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3752,7 +3748,7 @@
       },
       "FL-24": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3764,7 +3760,7 @@
       },
       "TX-13": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3776,7 +3772,7 @@
       },
       "TX-14": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3788,7 +3784,7 @@
       },
       "GA-01": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3800,7 +3796,7 @@
       },
       "GA-02": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3812,7 +3808,7 @@
       },
       "TX-16": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3824,7 +3820,7 @@
       },
       "GA-03": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3836,7 +3832,7 @@
       },
       "TX-17": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3848,7 +3844,7 @@
       },
       "GA-04": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3860,7 +3856,7 @@
       },
       "GA-05": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3872,7 +3868,7 @@
       },
       "GA-06": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3884,7 +3880,7 @@
       },
       "TX-19": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3896,7 +3892,7 @@
       },
       "GA-07": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3908,7 +3904,7 @@
       },
       "TX-20": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3920,7 +3916,7 @@
       },
       "GA-08": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3932,7 +3928,7 @@
       },
       "TX-21": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3944,7 +3940,7 @@
       },
       "GA-09": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3956,7 +3952,7 @@
       },
       "TX-24": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3968,7 +3964,7 @@
       },
       "TX-25": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3980,7 +3976,7 @@
       },
       "GA-12": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -3992,7 +3988,7 @@
       },
       "TX-26": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4004,7 +4000,7 @@
       },
       "GA-13": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4016,7 +4012,7 @@
       },
       "TX-27": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4028,7 +4024,7 @@
       },
       "HI-01": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4040,7 +4036,7 @@
       },
       "HI-02": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4052,7 +4048,7 @@
       },
       "TX-29": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4064,7 +4060,7 @@
       },
       "ID-01": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4076,7 +4072,7 @@
       },
       "TX-30": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4088,7 +4084,7 @@
       },
       "ID-02": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4100,7 +4096,7 @@
       },
       "TX-31": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4112,7 +4108,7 @@
       },
       "IL-01": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4124,7 +4120,7 @@
       },
       "TX-32": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4136,7 +4132,7 @@
       },
       "IL-02": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4148,7 +4144,7 @@
       },
       "IL-03": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4160,7 +4156,7 @@
       },
       "IL-04": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4172,7 +4168,7 @@
       },
       "IL-05": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4184,7 +4180,7 @@
       },
       "VT-01": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4196,7 +4192,7 @@
       },
       "IL-06": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4208,7 +4204,7 @@
       },
       "IL-07": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4220,7 +4216,7 @@
       },
       "IL-08": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4232,7 +4228,7 @@
       },
       "VA-03": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4244,7 +4240,7 @@
       },
       "IL-09": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4256,7 +4252,7 @@
       },
       "VA-04": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4268,7 +4264,7 @@
       },
       "IL-10": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4280,7 +4276,7 @@
       },
       "IL-11": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4292,7 +4288,7 @@
       },
       "VA-06": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4304,7 +4300,7 @@
       },
       "IL-12": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4316,7 +4312,7 @@
       },
       "IL-13": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4328,7 +4324,7 @@
       },
       "VA-08": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4340,7 +4336,7 @@
       },
       "IL-14": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4352,7 +4348,7 @@
       },
       "VA-09": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4364,7 +4360,7 @@
       },
       "IL-15": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4376,7 +4372,7 @@
       },
       "VA-10": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4388,7 +4384,7 @@
       },
       "IL-16": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4400,7 +4396,7 @@
       },
       "VA-11": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4412,7 +4408,7 @@
       },
       "IL-17": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4424,7 +4420,7 @@
       },
       "WA-01": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4436,7 +4432,7 @@
       },
       "WA-02": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4448,7 +4444,7 @@
       },
       "IN-02": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4460,7 +4456,7 @@
       },
       "IN-03": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4472,7 +4468,7 @@
       },
       "WA-04": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4484,7 +4480,7 @@
       },
       "IN-04": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4496,7 +4492,7 @@
       },
       "WA-06": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4508,7 +4504,7 @@
       },
       "IN-06": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4520,7 +4516,7 @@
       },
       "WA-07": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4532,7 +4528,7 @@
       },
       "IN-07": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4544,7 +4540,7 @@
       },
       "WA-08": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4556,7 +4552,7 @@
       },
       "IN-08": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4568,7 +4564,7 @@
       },
       "WA-09": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4580,7 +4576,7 @@
       },
       "IN-09": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4592,7 +4588,7 @@
       },
       "WV-01": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4604,7 +4600,7 @@
       },
       "WV-02": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4616,7 +4612,7 @@
       },
       "WI-02": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4628,7 +4624,7 @@
       },
       "IA-04": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4640,7 +4636,7 @@
       },
       "KS-01": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4652,7 +4648,7 @@
       },
       "WI-04": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4664,7 +4660,7 @@
       },
       "WI-05": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4676,7 +4672,7 @@
       },
       "KS-03": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4688,7 +4684,7 @@
       },
       "WI-06": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4700,7 +4696,7 @@
       },
       "KS-04": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4712,7 +4708,7 @@
       },
       "WI-07": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4724,7 +4720,7 @@
       },
       "KY-01": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4736,7 +4732,7 @@
       },
       "WI-08": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4748,7 +4744,7 @@
       },
       "KY-02": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4760,7 +4756,7 @@
       },
       "TX-22": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4772,7 +4768,7 @@
       },
       "KY-03": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4784,7 +4780,7 @@
       },
       "KY-04": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4796,7 +4792,7 @@
       },
       "SC-07": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4808,7 +4804,7 @@
       },
       "KY-05": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4820,7 +4816,7 @@
       },
       "NV-04": {
         "rating": "Likely Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4832,7 +4828,7 @@
       },
       "LA-01": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4844,7 +4840,7 @@
       },
       "TX-33": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4856,7 +4852,7 @@
       },
       "LA-02": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4868,7 +4864,7 @@
       },
       "TX-34": {
         "rating": "Toss-up",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4880,7 +4876,7 @@
       },
       "LA-03": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4892,7 +4888,7 @@
       },
       "LA-04": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4904,7 +4900,7 @@
       },
       "TX-36": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4916,7 +4912,7 @@
       },
       "AZ-09": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4928,7 +4924,7 @@
       },
       "FL-26": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4940,7 +4936,7 @@
       },
       "ME-01": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4952,7 +4948,7 @@
       },
       "WA-10": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4964,7 +4960,7 @@
       },
       "MD-01": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4976,7 +4972,7 @@
       },
       "MD-02": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -4988,7 +4984,7 @@
       },
       "OR-06": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -5000,7 +4996,7 @@
       },
       "MD-03": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -5012,7 +5008,7 @@
       },
       "TX-37": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -5024,7 +5020,7 @@
       },
       "MD-04": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -5036,7 +5032,7 @@
       },
       "MT-02": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -5048,7 +5044,7 @@
       },
       "MD-06": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -5060,7 +5056,7 @@
       },
       "NC-14": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -5072,7 +5068,7 @@
       },
       "MD-07": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -5084,7 +5080,7 @@
       },
       "FL-28": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -5096,7 +5092,7 @@
       },
       "MD-08": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -5108,7 +5104,7 @@
       },
       "MA-01": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -5120,7 +5116,7 @@
       },
       "MA-02": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -5132,7 +5128,7 @@
       },
       "MA-03": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -5144,7 +5140,7 @@
       },
       "MA-04": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -5156,7 +5152,7 @@
       },
       "MA-05": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -5168,7 +5164,7 @@
       },
       "MA-06": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -5180,7 +5176,7 @@
       },
       "MA-07": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -5192,7 +5188,7 @@
       },
       "MA-08": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -5204,7 +5200,7 @@
       },
       "MA-09": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -5216,7 +5212,7 @@
       },
       "MI-01": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -5228,7 +5224,7 @@
       },
       "MI-02": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/house/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
         "updated_at": "2025-12-05",
@@ -5240,7 +5236,7 @@
       },
       "OH-SEN": {
         "rating": "Not Up This Cycle",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/senate/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_senate_year=2026_district=all_clean.json",
         "updated_at": "2025-01-09",
@@ -5252,7 +5248,7 @@
       },
       "TX-SEN": {
         "rating": "Not Up This Cycle",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/senate/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_senate_year=2026_district=all_clean.json",
         "updated_at": "2025-01-09",
@@ -5264,7 +5260,7 @@
       },
       "GA-SEN": {
         "rating": "Not Up This Cycle",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/senate/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_senate_year=2026_district=all_clean.json",
         "updated_at": "2026-02-20",
@@ -5276,7 +5272,7 @@
       },
       "IA-SEN": {
         "rating": "Not Up This Cycle",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/senate/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_senate_year=2026_district=all_clean.json",
         "updated_at": "2023-01-06",
@@ -5288,7 +5284,7 @@
       },
       "KS-SEN": {
         "rating": "Not Up This Cycle",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/senate/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_senate_year=2026_district=all_clean.json",
         "updated_at": "2023-01-06",
@@ -5300,7 +5296,7 @@
       },
       "NE-SEN": {
         "rating": "Not Up This Cycle",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/senate/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_senate_year=2026_district=all_clean.json",
         "updated_at": "2025-01-09",
@@ -5312,7 +5308,7 @@
       },
       "SC-SEN": {
         "rating": "Not Up This Cycle",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/senate/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_senate_year=2026_district=all_clean.json",
         "updated_at": "2023-01-06",
@@ -5324,7 +5320,7 @@
       },
       "LA-SEN": {
         "rating": "Not Up This Cycle",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/senate/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_senate_year=2026_district=all_clean.json",
         "updated_at": "2023-01-06",
@@ -5336,7 +5332,7 @@
       },
       "MS-SEN": {
         "rating": "Not Up This Cycle",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/senate/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_senate_year=2026_district=all_clean.json",
         "updated_at": "2025-01-09",
@@ -5348,7 +5344,7 @@
       },
       "FL-SEN": {
         "rating": "Not Up This Cycle",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/senate/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_senate_year=2026_district=all_clean.json",
         "updated_at": "2025-01-09",
@@ -5360,7 +5356,7 @@
       },
       "NH-SEN": {
         "rating": "Not Up This Cycle",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/senate/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_senate_year=2026_district=all_clean.json",
         "updated_at": "2023-01-06",
@@ -5372,7 +5368,7 @@
       },
       "NC-SEN": {
         "rating": "Not Up This Cycle",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/senate/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_senate_year=2026_district=all_clean.json",
         "updated_at": "2023-01-06",
@@ -5384,7 +5380,7 @@
       },
       "MN-SEN": {
         "rating": "Not Up This Cycle",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/senate/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_senate_year=2026_district=all_clean.json",
         "updated_at": "2025-01-09",
@@ -5396,7 +5392,7 @@
       },
       "MI-SEN": {
         "rating": "Not Up This Cycle",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/senate/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_senate_year=2026_district=all_clean.json",
         "updated_at": "2025-01-09",
@@ -5408,7 +5404,7 @@
       },
       "AK-SEN": {
         "rating": "Not Up This Cycle",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/senate/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_senate_year=2026_district=all_clean.json",
         "updated_at": "2026-05-28",
@@ -5420,7 +5416,7 @@
       },
       "ME-SEN": {
         "rating": "Not Up This Cycle",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/senate/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_senate_year=2026_district=all_clean.json",
         "updated_at": "2025-01-09",
@@ -5432,7 +5428,7 @@
       },
       "MT-SEN": {
         "rating": "Not Up This Cycle",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/senate/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_senate_year=2026_district=all_clean.json",
         "updated_at": "2025-01-09",
@@ -5444,7 +5440,7 @@
       },
       "OK-SEN": {
         "rating": "Not Up This Cycle",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/senate/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_senate_year=2026_district=all_clean.json",
         "updated_at": "2023-01-06",
@@ -5456,7 +5452,7 @@
       },
       "WY-SEN": {
         "rating": "Not Up This Cycle",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/senate/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_senate_year=2026_district=all_clean.json",
         "updated_at": "2025-01-09",
@@ -5468,7 +5464,7 @@
       },
       "AL-SEN": {
         "rating": "Not Up This Cycle",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/senate/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_senate_year=2026_district=all_clean.json",
         "updated_at": "2025-01-01",
@@ -5480,7 +5476,7 @@
       },
       "IL-SEN": {
         "rating": "Not Up This Cycle",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/senate/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_senate_year=2026_district=all_clean.json",
         "updated_at": "2023-01-06",
@@ -5492,7 +5488,7 @@
       },
       "KY-SEN": {
         "rating": "Not Up This Cycle",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/senate/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_senate_year=2026_district=all_clean.json",
         "updated_at": "2023-01-06",
@@ -5504,7 +5500,7 @@
       },
       "DE-SEN": {
         "rating": "Not Up This Cycle",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/senate/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_senate_year=2026_district=all_clean.json",
         "updated_at": "2025-01-09",
@@ -5516,7 +5512,7 @@
       },
       "NJ-SEN": {
         "rating": "Not Up This Cycle",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/senate/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_senate_year=2026_district=all_clean.json",
         "updated_at": "2025-01-09",
@@ -5528,7 +5524,7 @@
       },
       "NM-SEN": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/senate/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_senate_year=2026_district=all_clean.json",
         "updated_at": "2025-01-09",
@@ -5540,7 +5536,7 @@
       },
       "VA-SEN": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/senate/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_senate_year=2026_district=all_clean.json",
         "updated_at": "2025-01-09",
@@ -5552,7 +5548,7 @@
       },
       "CO-SEN": {
         "rating": "Not Up This Cycle",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/senate/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_senate_year=2026_district=all_clean.json",
         "updated_at": "2023-01-06",
@@ -5564,7 +5560,7 @@
       },
       "MA-SEN": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/senate/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_senate_year=2026_district=all_clean.json",
         "updated_at": "2025-01-09",
@@ -5576,7 +5572,7 @@
       },
       "WV-SEN": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/senate/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_senate_year=2026_district=all_clean.json",
         "updated_at": "2025-01-09",
@@ -5588,7 +5584,7 @@
       },
       "OR-SEN": {
         "rating": "Not Up This Cycle",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/senate/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_senate_year=2026_district=all_clean.json",
         "updated_at": "2023-01-06",
@@ -5600,7 +5596,7 @@
       },
       "ID-SEN": {
         "rating": "Not Up This Cycle",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/senate/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_senate_year=2026_district=all_clean.json",
         "updated_at": "2023-01-06",
@@ -5612,7 +5608,7 @@
       },
       "RI-SEN": {
         "rating": "Solid Democrat",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/senate/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_senate_year=2026_district=all_clean.json",
         "updated_at": "2025-01-09",
@@ -5624,7 +5620,7 @@
       },
       "SD-SEN": {
         "rating": "Not Up This Cycle",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/senate/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_senate_year=2026_district=all_clean.json",
         "updated_at": "2023-01-06",
@@ -5636,7 +5632,7 @@
       },
       "TN-SEN": {
         "rating": "Solid Republican",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/senate/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_senate_year=2026_district=all_clean.json",
         "updated_at": "2025-01-09",
@@ -5648,7 +5644,7 @@
       },
       "AR-SEN": {
         "rating": "Not Up This Cycle",
-        "state": "current",
+        "state": "stale",
         "source": "https://insideelections.com/ratings/senate/",
         "source_api": "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_senate_year=2026_district=all_clean.json",
         "updated_at": "2023-01-06",
@@ -5672,20 +5668,16 @@
     {
       "name": "Inside Elections",
       "id": "inside_elections",
-      "state": "current",
-      "mode": "public API",
+      "state": "stale",
+      "mode": "last-known-good public API",
       "url": "https://insideelections.com/ratings/house/",
-      "api_urls": [
-        "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_house_year=2026_district=all_clean.json",
-        "https://insideelections.com/wp-content/themes/inside-elections/cache/ratings_latest_senate_year=2026_district=all_clean.json"
-      ],
       "last_updated": "2026-12-09",
       "ratings_count": 470,
-      "chambers": [
-        "house",
-        "senate"
-      ],
-      "note": "Native public ratings imported from the API links exposed on Inside Elections ratings pages; ratings remain external and never alter MIDTERM SIGNALS probabilities."
+      "note": "Live public API retrieval failed; retaining the last-known-good ratings snapshot without affecting MIDTERM SIGNALS probabilities.",
+      "errors": [
+        "house: HTTPError",
+        "senate: HTTPError"
+      ]
     },
     {
       "name": "Sabato's Crystal Ball",

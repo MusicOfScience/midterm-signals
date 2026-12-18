@@ -3,7 +3,7 @@
   "project": "MIDTERM SIGNALS",
   "release": "PROD v1.0",
   "election_date": "2026-11-03",
-  "generated_at": "2026-12-17T17:54:58.021499Z",
+  "generated_at": "2026-12-18T05:20:22.798100Z",
   "production_forecast": "published",
   "publication_label": "PROD v1.0 · LIVE BASELINE",
   "model": "MIDTERM SIGNALS baseline-v1.0",
@@ -13,7 +13,7 @@
   "upstream_commit": "24db84ab8ef5dcf68f3e3994a29ded9dccc7840c",
   "input_sha256": "b696421b6525cb2d13b88842f8b00b5b06787baa9d53bf42e85ea59f8cd34420",
   "qualitative_news_changes_probabilities": false,
-  "source_issues": 1,
+  "source_issues": 2,
   "limitations": [
     "No leakage-free 2018/2022 production replays are available yet; historical Brier/log-loss metrics are therefore withheld.",
     "Candidate-quality effects beyond incumbency are not separately estimated.",
@@ -22,7 +22,7 @@
     "The nowcast and election-day forecast do not yet use a separate explicit time-evolution process.",
     "Correlated national error is simulated, but cross-race correlation remains deliberately simple rather than a full geographic covariance model."
   ],
-  "enrichment_generated_at": "2026-12-17T17:55:06.609503Z",
+  "enrichment_generated_at": "2026-12-18T05:20:32.127410Z",
   "external_forecasters_automated": 1,
   "external_forecasters_tracked": 5,
   "fec_state": "current",
