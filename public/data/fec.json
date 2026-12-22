@@ -4,7 +4,7 @@
   "mode": "official bulk data",
   "url": "https://www.fec.gov/data/",
   "bulk_url": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip",
-  "last_success": "2026-12-21T21:02:56.735886Z",
+  "last_success": "2026-12-22T06:43:22.201489Z",
   "latest_coverage": "2026-12-31",
   "matched_candidates": 860,
   "note": "Official FEC current-campaign summaries. Reporting periods travel with every dollar figure; unmatched candidates remain missing rather than guessed.",
@@ -5980,10 +5980,10 @@
       "fec_candidate_id": "H6MI03198",
       "fec_name": "DEBOER, TERRI",
       "receipts": 888694.9,
-      "disbursements": 880143.28,
-      "cash_on_hand": 8551.62,
-      "debts_owed_by": 5000.0,
-      "coverage_through": "2026-11-23",
+      "disbursements": 888694.9,
+      "cash_on_hand": 0.0,
+      "debts_owed_by": 0.0,
+      "coverage_through": "2026-12-21",
       "source": "https://www.fec.gov/data/candidate/H6MI03198/?cycle=2026&election_full=true",
       "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
     },
@@ -6525,9 +6525,9 @@
       "party": "R",
       "fec_candidate_id": "H2MO04207",
       "fec_name": "ALFORD, MARK",
-      "receipts": 1655001.89,
+      "receipts": 1653001.89,
       "disbursements": 1132889.95,
-      "cash_on_hand": 754912.24,
+      "cash_on_hand": 737520.24,
       "debts_owed_by": 0.0,
       "coverage_through": "2026-11-23",
       "source": "https://www.fec.gov/data/candidate/H2MO04207/?cycle=2026&election_full=true",
@@ -12050,6 +12050,6 @@
       "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
     }
   ],
-  "generated_at": "2026-12-21T21:02:54.279288Z",
+  "generated_at": "2026-12-22T06:43:20.381469Z",
   "model_effect": "NONE"
 }
