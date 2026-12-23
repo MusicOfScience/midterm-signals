@@ -4,7 +4,7 @@
   "mode": "official bulk data",
   "url": "https://www.fec.gov/data/",
   "bulk_url": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip",
-  "last_success": "2026-12-23T05:58:57.659629Z",
+  "last_success": "2026-12-23T18:58:53.853320Z",
   "latest_coverage": "2026-12-31",
   "matched_candidates": 860,
   "note": "Official FEC current-campaign summaries. Reporting periods travel with every dollar figure; unmatched candidates remain missing rather than guessed.",
@@ -60,7 +60,7 @@
       "receipts": 5090301.51,
       "disbursements": 4544373.42,
       "cash_on_hand": 671059.75,
-      "debts_owed_by": 534459.39,
+      "debts_owed_by": 173531.0,
       "coverage_through": "2026-11-23",
       "source": "https://www.fec.gov/data/candidate/S6AL00476/?cycle=2026&election_full=true",
       "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
@@ -3264,8 +3264,8 @@
       "fec_candidate_id": "H6FL06399",
       "fec_name": "JENKINS, JENNIFER",
       "receipts": 1012958.5,
-      "disbursements": 996554.1,
-      "cash_on_hand": 16404.4,
+      "disbursements": 995554.1,
+      "cash_on_hand": 17404.4,
       "debts_owed_by": 0.0,
       "coverage_through": "2026-11-23",
       "source": "https://www.fec.gov/data/candidate/H6FL06399/?cycle=2026&election_full=true",
@@ -11313,9 +11313,9 @@
       "party": "R",
       "fec_candidate_id": "H0VA07133",
       "fec_name": "MCGUIRE, JOHN J. MR. III",
-      "receipts": 2640650.18,
+      "receipts": 2640422.91,
       "disbursements": 2566051.65,
-      "cash_on_hand": 109862.48,
+      "cash_on_hand": 108589.77,
       "debts_owed_by": 6573.0,
       "coverage_through": "2026-11-23",
       "source": "https://www.fec.gov/data/candidate/H0VA07133/?cycle=2026&election_full=true",
@@ -12050,6 +12050,6 @@
       "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
     }
   ],
-  "generated_at": "2026-12-23T05:58:55.463222Z",
+  "generated_at": "2026-12-23T18:58:51.705919Z",
   "model_effect": "NONE"
 }
