@@ -1,6 +1,20 @@
 {
-  "generated_at": "2026-12-25T05:58:11.210871Z",
+  "generated_at": "2026-12-25T18:42:58.341859Z",
   "signals": [
+    {
+      "id": "fec-S6NH00208-2026-12-23",
+      "date": "2026-12-23",
+      "category": "FUNDRAISING",
+      "race_code": "NH-SEN",
+      "geography": "NH-SEN",
+      "description": "FEC summary through 2026-12-23 records $6.1m receipts, $5.8m spending and $291k cash on hand for John E. Sununu.",
+      "source_name": "Federal Election Commission",
+      "source": "https://www.fec.gov/data/candidate/S6NH00208/?cycle=2026&election_full=true",
+      "provenance": "Official FEC current-campaign summary",
+      "model_effect": "NONE",
+      "importance": "high",
+      "confidence": "source-recorded"
+    },
     {
       "id": "rating-inside-LA-06-2026-12-09-Likely Republican",
       "date": "2026-12-09",
@@ -890,20 +904,6 @@
       "description": "FEC summary through 2026-11-23 records $26.4m receipts, $26.6m spending and $136k cash on hand for Chris Pappas.",
       "source_name": "Federal Election Commission",
       "source": "https://www.fec.gov/data/candidate/S6NH00141/?cycle=2026&election_full=true",
-      "provenance": "Official FEC current-campaign summary",
-      "model_effect": "NONE",
-      "importance": "high",
-      "confidence": "source-recorded"
-    },
-    {
-      "id": "fec-S6NH00208-2026-11-23",
-      "date": "2026-11-23",
-      "category": "FUNDRAISING",
-      "race_code": "NH-SEN",
-      "geography": "NH-SEN",
-      "description": "FEC summary through 2026-11-23 records $6.1m receipts, $5.7m spending and $297k cash on hand for John E. Sununu.",
-      "source_name": "Federal Election Commission",
-      "source": "https://www.fec.gov/data/candidate/S6NH00208/?cycle=2026&election_full=true",
       "provenance": "Official FEC current-campaign summary",
       "model_effect": "NONE",
       "importance": "high",
