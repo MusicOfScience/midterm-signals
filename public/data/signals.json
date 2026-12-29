@@ -1,6 +1,20 @@
 {
-  "generated_at": "2026-12-28T22:27:00.594812Z",
+  "generated_at": "2026-12-29T07:04:27.090785Z",
   "signals": [
+    {
+      "id": "fec-H4WA05168-2026-12-31",
+      "date": "2026-12-31",
+      "category": "FUNDRAISING",
+      "race_code": "WA-05",
+      "geography": "WA-05",
+      "description": "FEC summary through 2026-12-31 records $1.0m receipts, $1.0m spending and $0 cash on hand for Carmela Conroy.",
+      "source_name": "Federal Election Commission",
+      "source": "https://www.fec.gov/data/candidate/H4WA05168/?cycle=2026&election_full=true",
+      "provenance": "Official FEC current-campaign summary",
+      "model_effect": "NONE",
+      "importance": "normal",
+      "confidence": "source-recorded"
+    },
     {
       "id": "fec-S6NH00208-2026-12-23",
       "date": "2026-12-23",
@@ -355,7 +369,7 @@
       "category": "FUNDRAISING",
       "race_code": "FL-SEN",
       "geography": "FL-SEN",
-      "description": "FEC summary through 2026-11-23 records $15.7m receipts, $15.5m spending and $228k cash on hand for Angie Nixon.",
+      "description": "FEC summary through 2026-11-23 records $15.7m receipts, $15.5m spending and $220k cash on hand for Angie Nixon.",
       "source_name": "Federal Election Commission",
       "source": "https://www.fec.gov/data/candidate/S6FL00830/?cycle=2026&election_full=true",
       "provenance": "Official FEC current-campaign summary",
@@ -1660,20 +1674,6 @@
       "description": "FEC summary through 2026-11-23 records $8.0m receipts, $8.0m spending and $226k cash on hand for Juan Ciscomani.",
       "source_name": "Federal Election Commission",
       "source": "https://www.fec.gov/data/candidate/H2AZ02360/?cycle=2026&election_full=true",
-      "provenance": "Official FEC current-campaign summary",
-      "model_effect": "NONE",
-      "importance": "normal",
-      "confidence": "source-recorded"
-    },
-    {
-      "id": "fec-H6CO08013-2026-11-23",
-      "date": "2026-11-23",
-      "category": "FUNDRAISING",
-      "race_code": "CO-08",
-      "geography": "CO-08",
-      "description": "FEC summary through 2026-11-23 records $10.6m receipts, $10.4m spending and $193k cash on hand for Manny Rutinel.",
-      "source_name": "Federal Election Commission",
-      "source": "https://www.fec.gov/data/candidate/H6CO08013/?cycle=2026&election_full=true",
       "provenance": "Official FEC current-campaign summary",
       "model_effect": "NONE",
       "importance": "normal",

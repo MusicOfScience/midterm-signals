@@ -2,8 +2,8 @@
   "schema_version": "1.0.0",
   "model": "MIDTERM SIGNALS baseline-v1.0",
   "production_forecast": "published",
-  "generated_at": "2026-12-28T22:26:51.538999Z",
-  "data_refreshed_at": "2026-12-28T22:26:51.538999Z",
+  "generated_at": "2026-12-29T07:04:19.050340Z",
+  "data_refreshed_at": "2026-12-29T07:04:19.050340Z",
   "election_date": "2026-11-03",
   "days_to_election": 0,
   "summary": {
@@ -14260,9 +14260,9 @@
             "party": "D",
             "fec_candidate_id": "S6FL00830",
             "fec_name": "NIXON, ANGELA",
-            "receipts": 15743082.45,
-            "disbursements": 15512040.04,
-            "cash_on_hand": 228262.41,
+            "receipts": 15736302.45,
+            "disbursements": 15515970.32,
+            "cash_on_hand": 220332.13,
             "debts_owed_by": 449303.63,
             "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/S6FL00830/?cycle=2026&election_full=true",
@@ -27163,16 +27163,16 @@
             "party": "R",
             "fec_candidate_id": "H6CA24345",
             "fec_name": "SMITH, ROBERT BOB J",
-            "receipts": 363378.15,
-            "disbursements": 336074.42,
-            "cash_on_hand": 27303.73,
-            "debts_owed_by": 32640.1,
-            "coverage_through": "2026-11-23",
+            "receipts": 370498.63,
+            "disbursements": 370498.63,
+            "cash_on_hand": 0.0,
+            "debts_owed_by": 0.0,
+            "coverage_through": "2026-12-28",
             "source": "https://www.fec.gov/data/candidate/H6CA24345/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": false
+        "coverage_mismatch": true
       },
       "change": {
         "dem_probability": 0.0,
@@ -38725,11 +38725,11 @@
             "party": "D",
             "fec_candidate_id": "H6LA05291",
             "fec_name": "MCKAY, DAN",
-            "receipts": 121467.95,
-            "disbursements": 116234.36,
-            "cash_on_hand": 5233.59,
-            "debts_owed_by": 41850.0,
-            "coverage_through": "2026-11-23",
+            "receipts": 123618.47,
+            "disbursements": 123618.47,
+            "cash_on_hand": 0.0,
+            "debts_owed_by": 0.0,
+            "coverage_through": "2026-12-23",
             "source": "https://www.fec.gov/data/candidate/H6LA05291/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           },
@@ -38748,7 +38748,7 @@
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": false
+        "coverage_mismatch": true
       },
       "change": {
         "dem_probability": 0.0,
@@ -50283,9 +50283,9 @@
             "party": "D",
             "fec_candidate_id": "H6OH07168",
             "fec_name": "POINDEXTER, BRIAN",
-            "receipts": 4312089.78,
-            "disbursements": 4252309.19,
-            "cash_on_hand": 59780.59,
+            "receipts": 4310089.78,
+            "disbursements": 4248809.19,
+            "cash_on_hand": 61280.59,
             "debts_owed_by": 18900.0,
             "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H6OH07168/?cycle=2026&election_full=true",
@@ -60607,15 +60607,15 @@
             "fec_candidate_id": "H6WA02228",
             "fec_name": "FELLER, EDWIN HAROLD",
             "receipts": 14984.86,
-            "disbursements": 10126.44,
-            "cash_on_hand": 4858.42,
+            "disbursements": 14984.86,
+            "cash_on_hand": 0.0,
             "debts_owed_by": 0.0,
-            "coverage_through": "2026-11-23",
+            "coverage_through": "2026-12-31",
             "source": "https://www.fec.gov/data/candidate/H6WA02228/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": false
+        "coverage_mismatch": true
       },
       "change": {
         "dem_probability": 0.0,
@@ -60882,11 +60882,11 @@
             "party": "D",
             "fec_candidate_id": "H4WA05168",
             "fec_name": "CONROY, CARMELA",
-            "receipts": 999411.42,
-            "disbursements": 998505.77,
-            "cash_on_hand": 14047.24,
-            "debts_owed_by": 13506.7,
-            "coverage_through": "2026-11-23",
+            "receipts": 1007387.42,
+            "disbursements": 1020529.01,
+            "cash_on_hand": 0.0,
+            "debts_owed_by": 0.0,
+            "coverage_through": "2026-12-31",
             "source": "https://www.fec.gov/data/candidate/H4WA05168/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           },
@@ -60905,7 +60905,7 @@
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": false
+        "coverage_mismatch": true
       },
       "change": {
         "dem_probability": 0.0,
@@ -62267,7 +62267,7 @@
       "kind": "public Git repository",
       "state": "current",
       "url": "https://github.com/ElectIndex/26_us_forecast_data",
-      "last_success": "2026-12-28T22:26:51.538999Z",
+      "last_success": "2026-12-29T07:04:19.050340Z",
       "note": "Pinned by commit before each model run."
     },
     {
@@ -62300,7 +62300,7 @@
       "kind": "third-party forecast",
       "state": "current",
       "url": "https://insideelections.com/ratings/house/",
-      "last_success": "2026-12-28T22:27:00.594812Z",
+      "last_success": "2026-12-29T07:04:27.090785Z",
       "last_observation": "2026-12-09",
       "note": "470 native race ratings via public API; no model effect."
     },
@@ -62334,7 +62334,7 @@
       "kind": "campaign finance",
       "state": "current",
       "url": "https://www.fec.gov/data/",
-      "last_success": "2026-12-28T22:27:02.875084Z",
+      "last_success": "2026-12-29T07:04:29.602449Z",
       "last_observation": "2026-12-31",
       "note": "Official bulk adapter; 860 candidate summaries matched to production candidates."
     },
@@ -62343,8 +62343,8 @@
       "label": "Campaign signals",
       "kind": "structured election intelligence",
       "state": "current",
-      "last_success": "2026-12-28T22:27:00.594812Z",
-      "last_observation": "2026-12-23",
+      "last_success": "2026-12-29T07:04:27.090785Z",
+      "last_observation": "2026-12-31",
       "note": "120 structured records. Poll inputs are labelled; qualitative/external/FEC context defaults to model effect NONE."
     },
     {
@@ -63196,9 +63196,9 @@
         "party": "D",
         "fec_candidate_id": "S6FL00830",
         "fec_name": "NIXON, ANGELA",
-        "receipts": 15743082.45,
-        "disbursements": 15512040.04,
-        "cash_on_hand": 228262.41,
+        "receipts": 15736302.45,
+        "disbursements": 15515970.32,
+        "cash_on_hand": 220332.13,
         "debts_owed_by": 449303.63,
         "coverage_through": "2026-11-23",
         "source": "https://www.fec.gov/data/candidate/S6FL00830/?cycle=2026&election_full=true",
@@ -64400,9 +64400,9 @@
         "party": "D",
         "fec_candidate_id": "H6OH07168",
         "fec_name": "POINDEXTER, BRIAN",
-        "receipts": 4312089.78,
-        "disbursements": 4252309.19,
-        "cash_on_hand": 59780.59,
+        "receipts": 4310089.78,
+        "disbursements": 4248809.19,
+        "cash_on_hand": 61280.59,
         "debts_owed_by": 18900.0,
         "coverage_through": "2026-11-23",
         "source": "https://www.fec.gov/data/candidate/H6OH07168/?cycle=2026&election_full=true",
@@ -65184,11 +65184,11 @@
         "party": "D",
         "fec_candidate_id": "H4WA05168",
         "fec_name": "CONROY, CARMELA",
-        "receipts": 999411.42,
-        "disbursements": 998505.77,
-        "cash_on_hand": 14047.24,
-        "debts_owed_by": 13506.7,
-        "coverage_through": "2026-11-23",
+        "receipts": 1007387.42,
+        "disbursements": 1020529.01,
+        "cash_on_hand": 0.0,
+        "debts_owed_by": 0.0,
+        "coverage_through": "2026-12-31",
         "source": "https://www.fec.gov/data/candidate/H4WA05168/?cycle=2026&election_full=true",
         "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
       },
@@ -65323,6 +65323,20 @@
     "note": "Official FEC current-campaign summaries. Reporting periods travel with every dollar figure; unmatched candidates remain missing rather than guessed."
   },
   "campaign_signals": [
+    {
+      "id": "fec-H4WA05168-2026-12-31",
+      "date": "2026-12-31",
+      "category": "FUNDRAISING",
+      "race_code": "WA-05",
+      "geography": "WA-05",
+      "description": "FEC summary through 2026-12-31 records $1.0m receipts, $1.0m spending and $0 cash on hand for Carmela Conroy.",
+      "source_name": "Federal Election Commission",
+      "source": "https://www.fec.gov/data/candidate/H4WA05168/?cycle=2026&election_full=true",
+      "provenance": "Official FEC current-campaign summary",
+      "model_effect": "NONE",
+      "importance": "normal",
+      "confidence": "source-recorded"
+    },
     {
       "id": "fec-S6NH00208-2026-12-23",
       "date": "2026-12-23",
@@ -65677,7 +65691,7 @@
       "category": "FUNDRAISING",
       "race_code": "FL-SEN",
       "geography": "FL-SEN",
-      "description": "FEC summary through 2026-11-23 records $15.7m receipts, $15.5m spending and $228k cash on hand for Angie Nixon.",
+      "description": "FEC summary through 2026-11-23 records $15.7m receipts, $15.5m spending and $220k cash on hand for Angie Nixon.",
       "source_name": "Federal Election Commission",
       "source": "https://www.fec.gov/data/candidate/S6FL00830/?cycle=2026&election_full=true",
       "provenance": "Official FEC current-campaign summary",
@@ -66982,20 +66996,6 @@
       "description": "FEC summary through 2026-11-23 records $8.0m receipts, $8.0m spending and $226k cash on hand for Juan Ciscomani.",
       "source_name": "Federal Election Commission",
       "source": "https://www.fec.gov/data/candidate/H2AZ02360/?cycle=2026&election_full=true",
-      "provenance": "Official FEC current-campaign summary",
-      "model_effect": "NONE",
-      "importance": "normal",
-      "confidence": "source-recorded"
-    },
-    {
-      "id": "fec-H6CO08013-2026-11-23",
-      "date": "2026-11-23",
-      "category": "FUNDRAISING",
-      "race_code": "CO-08",
-      "geography": "CO-08",
-      "description": "FEC summary through 2026-11-23 records $10.6m receipts, $10.4m spending and $193k cash on hand for Manny Rutinel.",
-      "source_name": "Federal Election Commission",
-      "source": "https://www.fec.gov/data/candidate/H6CO08013/?cycle=2026&election_full=true",
       "provenance": "Official FEC current-campaign summary",
       "model_effect": "NONE",
       "importance": "normal",
@@ -77848,7 +77848,7 @@
       "gcb_polls.csv",
       "race_polls.csv"
     ],
-    "retrieved_at": "2026-12-28T22:26:51.538999Z",
+    "retrieved_at": "2026-12-29T07:04:19.050340Z",
     "note": "MIDTERM SIGNALS consumes factual/curated election inputs from the upstream repository, not its forecast probabilities. Numerical transformations and simulations are performed here."
   },
   "limitations": [
@@ -77867,12 +77867,25 @@
     "senate_expected_dem_seats": 0.0,
     "generic_ballot_d_minus_r": 0.0,
     "changed_inputs": [],
-    "previous_generated_at": "2026-12-28T06:28:08.050687Z"
+    "previous_generated_at": "2026-12-28T22:26:51.538999Z"
   },
   "briefing": {
     "thirty_second_read": "MIDTERM SIGNALS gives Democrats a 96% probability of House control and a 82% probability of Senate control. The current weighted generic congressional ballot is D+8.4. The House 80% Democratic-seat interval is 222–257; the Senate interval is 50–55."
   },
   "history_summaries": [
+    {
+      "file": "2026-12-29T070419Z.json",
+      "generated_at": "2026-12-29T07:04:19.050340Z",
+      "house": 0.9568,
+      "senate": 0.815,
+      "house_seats": 239.2,
+      "senate_seats": 52.3,
+      "generic_ballot_d_minus_r": 8.4,
+      "model": "MIDTERM SIGNALS baseline-v1.0",
+      "upstream_commit": "24db84ab8ef5dcf68f3e3994a29ded9dccc7840c",
+      "input_sha256": "b696421b6525cb2d13b88842f8b00b5b06787baa9d53bf42e85ea59f8cd34420",
+      "changed_inputs": []
+    },
     {
       "file": "2026-12-28T222651Z.json",
       "generated_at": "2026-12-28T22:26:51.538999Z",
