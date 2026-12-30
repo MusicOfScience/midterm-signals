@@ -2,8 +2,8 @@
   "schema_version": "1.0.0",
   "model": "MIDTERM SIGNALS baseline-v1.0",
   "production_forecast": "published",
-  "generated_at": "2026-12-29T19:56:42.500810Z",
-  "data_refreshed_at": "2026-12-29T19:56:42.500810Z",
+  "generated_at": "2026-12-30T19:29:53.050361Z",
+  "data_refreshed_at": "2026-12-30T19:29:53.050361Z",
   "election_date": "2026-11-03",
   "days_to_election": 0,
   "summary": {
@@ -25255,11 +25255,11 @@
             "party": "D",
             "fec_candidate_id": "H6AZ09085",
             "fec_name": "STERBINSKY, DANIELLE",
-            "receipts": 461874.78,
-            "disbursements": 431926.95,
-            "cash_on_hand": 33625.81,
+            "receipts": 479940.91,
+            "disbursements": 475947.01,
+            "cash_on_hand": 7671.88,
             "debts_owed_by": 0.0,
-            "coverage_through": "2026-10-14",
+            "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H6AZ09085/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           },
@@ -25278,7 +25278,7 @@
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
-        "coverage_mismatch": true
+        "coverage_mismatch": false
       },
       "change": {
         "dem_probability": 0.0,
@@ -39485,9 +39485,9 @@
             "party": "D",
             "fec_candidate_id": "H0MA10082",
             "fec_name": "KEATING, WILLIAM R",
-            "receipts": 589375.68,
-            "disbursements": 803005.89,
-            "cash_on_hand": 452237.29,
+            "receipts": 589390.68,
+            "disbursements": 803006.49,
+            "cash_on_hand": 452251.69,
             "debts_owed_by": 0.0,
             "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H0MA10082/?cycle=2026&election_full=true",
@@ -44522,6 +44522,20 @@
             "debts_owed_by": 0.0,
             "coverage_through": "2026-11-23",
             "source": "https://www.fec.gov/data/candidate/H6NC08202/?cycle=2026&election_full=true",
+            "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
+          },
+          {
+            "race_code": "NC-08",
+            "candidate": "Mark Harris",
+            "party": "R",
+            "fec_candidate_id": "H6NC09200",
+            "fec_name": "HARRIS, MARK E",
+            "receipts": 1290817.43,
+            "disbursements": 1148469.88,
+            "cash_on_hand": 249880.27,
+            "debts_owed_by": 0.0,
+            "coverage_through": "2026-11-23",
+            "source": "https://www.fec.gov/data/candidate/H6NC09200/?cycle=2026&election_full=true",
             "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
           }
         ],
@@ -49586,8 +49600,8 @@
             "party": "D",
             "fec_candidate_id": "H8NY25105",
             "fec_name": "MORELLE, JOSEPH D",
-            "receipts": 2482487.77,
-            "disbursements": 2400928.49,
+            "receipts": 2483537.77,
+            "disbursements": 2401978.49,
             "cash_on_hand": 461763.56,
             "debts_owed_by": 0.0,
             "coverage_through": "2026-11-23",
@@ -62267,7 +62281,7 @@
       "kind": "public Git repository",
       "state": "current",
       "url": "https://github.com/ElectIndex/26_us_forecast_data",
-      "last_success": "2026-12-29T19:56:42.500810Z",
+      "last_success": "2026-12-30T19:29:53.050361Z",
       "note": "Pinned by commit before each model run."
     },
     {
@@ -62300,7 +62314,7 @@
       "kind": "third-party forecast",
       "state": "current",
       "url": "https://insideelections.com/ratings/house/",
-      "last_success": "2026-12-29T19:56:49.102034Z",
+      "last_success": "2026-12-30T19:30:02.993056Z",
       "last_observation": "2026-12-09",
       "note": "470 native race ratings via public API; no model effect."
     },
@@ -62334,16 +62348,16 @@
       "kind": "campaign finance",
       "state": "current",
       "url": "https://www.fec.gov/data/",
-      "last_success": "2026-12-29T19:56:51.391981Z",
+      "last_success": "2026-12-30T19:30:05.203487Z",
       "last_observation": "2026-12-31",
-      "note": "Official bulk adapter; 860 candidate summaries matched to production candidates."
+      "note": "Official bulk adapter; 861 candidate summaries matched to production candidates."
     },
     {
       "id": "campaign_signals",
       "label": "Campaign signals",
       "kind": "structured election intelligence",
       "state": "current",
-      "last_success": "2026-12-29T19:56:49.102034Z",
+      "last_success": "2026-12-30T19:30:02.993056Z",
       "last_observation": "2026-12-31",
       "note": "120 structured records. Poll inputs are labelled; qualitative/external/FEC context defaults to model effect NONE."
     },
@@ -65319,7 +65333,7 @@
         "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
       }
     ],
-    "matched_candidates": 860,
+    "matched_candidates": 861,
     "note": "Official FEC current-campaign summaries. Reporting periods travel with every dollar figure; unmatched candidates remain missing rather than guessed."
   },
   "campaign_signals": [
@@ -77848,7 +77862,7 @@
       "gcb_polls.csv",
       "race_polls.csv"
     ],
-    "retrieved_at": "2026-12-29T19:56:42.500810Z",
+    "retrieved_at": "2026-12-30T19:29:53.050361Z",
     "note": "MIDTERM SIGNALS consumes factual/curated election inputs from the upstream repository, not its forecast probabilities. Numerical transformations and simulations are performed here."
   },
   "limitations": [
@@ -77867,12 +77881,25 @@
     "senate_expected_dem_seats": 0.0,
     "generic_ballot_d_minus_r": 0.0,
     "changed_inputs": [],
-    "previous_generated_at": "2026-12-29T07:04:19.050340Z"
+    "previous_generated_at": "2026-12-29T19:56:42.500810Z"
   },
   "briefing": {
     "thirty_second_read": "MIDTERM SIGNALS gives Democrats a 96% probability of House control and a 82% probability of Senate control. The current weighted generic congressional ballot is D+8.4. The House 80% Democratic-seat interval is 222–257; the Senate interval is 50–55."
   },
   "history_summaries": [
+    {
+      "file": "2026-12-30T192953Z.json",
+      "generated_at": "2026-12-30T19:29:53.050361Z",
+      "house": 0.9568,
+      "senate": 0.815,
+      "house_seats": 239.2,
+      "senate_seats": 52.3,
+      "generic_ballot_d_minus_r": 8.4,
+      "model": "MIDTERM SIGNALS baseline-v1.0",
+      "upstream_commit": "24db84ab8ef5dcf68f3e3994a29ded9dccc7840c",
+      "input_sha256": "b696421b6525cb2d13b88842f8b00b5b06787baa9d53bf42e85ea59f8cd34420",
+      "changed_inputs": []
+    },
     {
       "file": "2026-12-29T195642Z.json",
       "generated_at": "2026-12-29T19:56:42.500810Z",
