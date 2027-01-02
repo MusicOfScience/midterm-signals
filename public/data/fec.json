@@ -4,7 +4,7 @@
   "mode": "official bulk data",
   "url": "https://www.fec.gov/data/",
   "bulk_url": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip",
-  "last_success": "2027-01-02T06:09:16.774274Z",
+  "last_success": "2027-01-02T18:23:16.844592Z",
   "latest_coverage": "2026-12-31",
   "matched_candidates": 861,
   "note": "Official FEC current-campaign summaries. Reporting periods travel with every dollar figure; unmatched candidates remain missing rather than guessed.",
@@ -1822,10 +1822,10 @@
       "fec_candidate_id": "H6CA18172",
       "fec_name": "LEWIS, SHANE",
       "receipts": 119971.69,
-      "disbursements": 116162.75,
-      "cash_on_hand": 3808.94,
+      "disbursements": 118876.6,
+      "cash_on_hand": 1095.09,
       "debts_owed_by": 61888.97,
-      "coverage_through": "2026-11-23",
+      "coverage_through": "2026-12-31",
       "source": "https://www.fec.gov/data/candidate/H6CA18172/?cycle=2026&election_full=true",
       "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
     },
@@ -5909,9 +5909,9 @@
       "party": "D",
       "fec_candidate_id": "H4MI01155",
       "fec_name": "BARR, CALLIE",
-      "receipts": 1903821.86,
-      "disbursements": 1874849.91,
-      "cash_on_hand": 36612.65,
+      "receipts": 1903448.86,
+      "disbursements": 1874674.97,
+      "cash_on_hand": 36414.59,
       "debts_owed_by": 0.0,
       "coverage_through": "2026-11-23",
       "source": "https://www.fec.gov/data/candidate/H4MI01155/?cycle=2026&election_full=true",
@@ -12064,6 +12064,6 @@
       "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
     }
   ],
-  "generated_at": "2027-01-02T06:09:14.628187Z",
+  "generated_at": "2027-01-02T18:23:14.686464Z",
   "model_effect": "NONE"
 }
