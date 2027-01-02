@@ -4,7 +4,7 @@
   "mode": "official bulk data",
   "url": "https://www.fec.gov/data/",
   "bulk_url": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip",
-  "last_success": "2027-01-01T06:51:40.848996Z",
+  "last_success": "2027-01-02T06:09:16.774274Z",
   "latest_coverage": "2026-12-31",
   "matched_candidates": 861,
   "note": "Official FEC current-campaign summaries. Reporting periods travel with every dollar figure; unmatched candidates remain missing rather than guessed.",
@@ -12064,6 +12064,6 @@
       "bulk_source": "https://www.fec.gov/files/bulk-downloads/2026/webl26.zip"
     }
   ],
-  "generated_at": "2027-01-01T06:51:38.413777Z",
+  "generated_at": "2027-01-02T06:09:14.628187Z",
   "model_effect": "NONE"
 }
